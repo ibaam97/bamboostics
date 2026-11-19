@@ -2,20 +2,20 @@ const signals = [
   {
     stat: "Dec 2026",
     source: "EU Deforestation Regulation",
-    headline: "A Compliance Cliff for Chinese Exporters",
-    body: "The EUDR comes into full force December 2026. Bamboo is a grass — not a tree — and is inherently exempt. African suppliers operating without deforestation risk are being positioned as the cleanest alternative in the global supply chain. Chinese exporters, who account for 67% of global bamboo trade, face growing scrutiny they cannot easily resolve.",
+    headline: "A New Standard for Responsible Sourcing",
+    body: "The EUDR comes into full force in December 2026. Bamboo is a grass, and Bamboostic is building traceability and land-use documentation into its supply chain to support buyer due diligence.",
   },
   {
     stat: "₦6.5T",
     source: "Nigeria Construction Industry",
-    headline: "The Biggest Building Market on the Continent",
-    body: "Nigeria's construction industry is valued at over ₦6.5 trillion, underpinned by a housing deficit exceeding 20 million units. Steel and concrete costs have risen sharply. Bamboo — structurally competitive, faster-growing, and locally sourced — is not a substitute being forced on the market. It is a substitute the market is pulling toward.",
+    headline: "A Major Market for Building Materials",
+    body: "Nigeria's construction industry is valued at over ₦6.5 trillion, underpinned by a housing deficit exceeding 20 million units. Demand for locally sourced, durable materials creates opportunities for bamboo in construction and development.",
   },
   {
     stat: "$122B",
     source: "Africa Carbon Market — Projected 2033",
     headline: "Carbon Is Becoming a Revenue Line, Not a Side Note",
-    body: "Africa's voluntary carbon market is projected to grow from $15 billion to $122 billion by 2033. Bamboostic's cultivation model — bamboo sequesters 35% more CO₂ than most trees, regrows from existing root systems without replanting — is structured to generate verifiable carbon credits as a secondary revenue stream alongside commercial bamboo supply.",
+    body: "Africa's voluntary carbon market is projected to grow from $15 billion to $122 billion by 2033. Bamboo regrows from established root systems after harvest; Bamboostic is exploring whether its cultivation operations can qualify for verified credits as a potential supplementary revenue stream.",
   },
 ];
 
@@ -34,8 +34,8 @@ export default function Testimonials() {
             <span className="text-bamboo-600">The execution is what remains.</span>
           </h2>
           <p className="text-bamboo-600 leading-relaxed">
-            Bamboostic is in its commercial launch phase. Rather than invent
-            the stories, here are the forces already shaping the market we are
+            Bamboostic is in its commercial launch phase. Here are the forces
+            already shaping the market we are
             entering.
           </p>
         </div>
@@ -76,7 +76,7 @@ export default function Testimonials() {
             <span className="text-bamboo-100 font-semibold">A note on transparency:</span>{" "}
             Bamboostic enters commercial operations in 2026. We have no
             fabricated customer reviews. What we have is a working operation,
-            a verified joint venture, an independent valuation, and a market
+            96 hectares of land, an independent valuation, and a market
             timing that is difficult to ignore. We would rather earn your
             trust with facts than ask for it with fiction.
           </p>

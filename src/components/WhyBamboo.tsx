@@ -5,10 +5,10 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
       </svg>
     ),
-    stat: "67%",
-    title: "China's Grip Is Loosening",
+    stat: "3–5 yrs",
+    title: "Bamboo Grows Without Annual Replanting",
     description:
-      "China controls 67% of global processed bamboo exports. US tariffs, EUDR supply-chain scrutiny, and rising freight costs are pushing buyers to diversify. West Africa — same tropical latitude, deforestation-free by default — is the natural alternative origin. Bamboostic is already positioned to fill that gap.",
+      "Bamboo reaches harvestable maturity in 3–5 years and regrows from established root systems after harvest. This supports ongoing cultivation without annual replanting and provides a renewable material source for construction and manufacturing.",
   },
   {
     icon: (
@@ -19,7 +19,7 @@ const reasons = [
     stat: "Dec 2026",
     title: "EUDR Changes the Rules",
     description:
-      "The EU Deforestation Regulation comes into full force in December 2026, requiring supply-chain due diligence for all forest-risk commodities. Bamboo is a grass — not a tree — making it inherently non-deforestation. Every Bamboostic shipment is clean-origin without the compliance overhead facing Chinese and Southeast Asian producers.",
+      "The EU Deforestation Regulation comes into full force in December 2026, requiring supply-chain due diligence for forest-risk commodities. Bamboo is a grass, and Bamboostic is building traceability and land-use documentation into its supply chain.",
   },
   {
     icon: (
@@ -30,7 +30,7 @@ const reasons = [
     stat: "20M+",
     title: "Nigeria Needs 20 Million Homes",
     description:
-      "Nigeria's housing deficit stands at over 20 million units — a ₦6.5 trillion construction opportunity. Most structural timber is imported, adding cost and lead time. Bamboo reaches structural maturity in 3–5 years versus 25+ for hardwood, offers comparable performance to steel in tensile applications, and can be sourced entirely within Nigeria.",
+      "Nigeria's housing deficit stands at over 20 million units — a ₦6.5 trillion construction opportunity. Bamboo reaches harvestable maturity in 3–5 years and can be sourced within Nigeria, offering a renewable material option for construction.",
   },
   {
     icon: (
@@ -41,7 +41,7 @@ const reasons = [
     stat: "$122B",
     title: "Carbon Credentials, Real Returns",
     description:
-      "Bamboo sequesters 35% more CO₂ than equivalent trees. Africa's carbon market is forecast to grow from $15B to $122B by 2033. Bamboostic's castor-bamboo intercropping model creates dual commercial income streams while improving soil health — giving buyers and investors measurable ESG value alongside every commercial order.",
+      "Bamboo regrows from established root systems after harvest. Africa's carbon market is forecast to grow from $15B to $122B by 2033, creating potential opportunities for cultivation projects that can demonstrate and verify their climate impact.",
   },
 ];
 

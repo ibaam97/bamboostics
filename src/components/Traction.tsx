@@ -3,9 +3,8 @@ import Link from "next/link";
 const traction = [
   {
     value: "96 ha",
-    label: "Certified JV Farmland",
-    context:
-      "Secured with FUNAAB — Nigeria's leading agricultural university — in Abeokuta, Ogun State",
+    label: "Total Land",
+    context: "96 hectares of land for bamboo cultivation",
   },
   {
     value: "35,000+",
@@ -38,12 +37,6 @@ const market = [
     label: "Nigeria Housing Deficit",
     context:
       "Structural shortfall driving massive domestic demand for affordable, sustainable building materials",
-  },
-  {
-    value: "67%",
-    label: "China's Export Share",
-    context:
-      "China dominates global bamboo supply — US tariff pressures and EUDR create space for African alternatives",
   },
   {
     value: "Dec 2026",
@@ -107,7 +100,7 @@ export default function Traction() {
           <p className="text-xs font-bold uppercase tracking-widest text-earth-500 mb-5">
             The Market Opportunity
           </p>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
             {market.map((stat) => (
               <div
                 key={stat.label}

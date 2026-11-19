@@ -1,9 +1,9 @@
 const pillars = [
   {
-    stat: "35%",
-    statLabel: "More CO₂ sequestered vs. trees",
-    title: "Climate-Positive by Design",
-    body: "Bamboo sequesters 35% more CO₂ than an equivalent stand of trees — while producing significantly more harvestable material per hectare. Because bamboo regrows from its root system after harvest, there is no replanting cycle, no soil disruption, and no gap in carbon sequestration. The land keeps working.",
+    stat: "3–5 yrs",
+    statLabel: "to harvestable maturity",
+    title: "A Renewable Material",
+    body: "Bamboo regrows from established root systems after harvest and does not require annual replanting. This supports a renewable supply when the crop is cultivated and harvested responsibly.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
@@ -14,7 +14,7 @@ const pillars = [
     stat: "EUDR",
     statLabel: "Compliant — inherently",
     title: "Bamboo Is a Grass, Not a Tree",
-    body: "The EU Deforestation Regulation restricts imports tied to deforestation. Bamboo is classified as a grass — growing it does not constitute deforestation under EUDR. No special certification. No compliance overhead. Chinese timber and wood-product exporters face mounting documentation burdens and scrutiny; Bamboostic supply chains do not.",
+    body: "The EU Deforestation Regulation restricts imports tied to deforestation. Bamboo is classified as a grass, and its cultivation does not require forest clearing. Bamboostic is building land-use and supply-chain records to support buyer due diligence.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
@@ -25,21 +25,10 @@ const pillars = [
     stat: "$122B",
     statLabel: "Africa carbon market by 2033",
     title: "Carbon Credits as a Revenue Stream",
-    body: "Africa's voluntary carbon market is projected to grow from $15 billion today to $122 billion by 2033 — driven by accelerating corporate net-zero commitments and tightening regulatory frameworks. Bamboostic's cultivation operations are being structured from the outset to generate verified carbon credits as a parallel, non-dilutive revenue stream alongside product sales.",
+    body: "Africa's voluntary carbon market is projected to grow from $15 billion today to $122 billion by 2033. Bamboostic is exploring whether its cultivation operations can qualify for verified carbon credits as a potential supplementary revenue stream alongside product sales.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
-      </svg>
-    ),
-  },
-  {
-    stat: "₦30B+",
-    statLabel: "Castor oil Nigeria imports annually",
-    title: "The Castor-Bamboo Intercrop",
-    body: "Our flagship agroforestry model at FUNAAB grows castor and bamboo on the same land. Castor generates annual cash flow while the bamboo inventory builds over three to five years. Castor suppresses weeds, fixes nitrogen, and improves soil health — reducing input costs across both crops. Nigeria is the world's third-largest castor seed producer, yet imports over ₦30 billion in castor oil derivatives every year. Bamboostic captures both sides.",
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
       </svg>
     ),
   },

@@ -22,7 +22,7 @@ const members = [
     name: "Laja Adesina",
     role: "Cultivation & R&D",
     discipline: "Agronomy & Animal Science",
-    bio: "The agronomic foundation of the FUNAAB joint venture. Leads species selection, planting schedules, soil health, and yield optimisation — including the castor-bamboo intercropping model that generates short-cycle cash flow alongside the long-term bamboo inventory.",
+    bio: "Leads bamboo species selection, planting schedules, soil health, and yield optimisation, supporting the development of a consistent long-term bamboo supply.",
     avatarBg: "bg-sage",
     avatarText: "text-bamboo-900",
   },
@@ -50,9 +50,9 @@ export default function Team() {
             Built by People Who Know the Ground.
           </h2>
           <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
-            Bamboostic is not a concept. It is a working operation built by four
-            specialists — in architecture, engineering, agronomy, and trade —
-            who each contribute a layer the others cannot replicate.
+            Bamboostic is a working operation built by specialists in
+            architecture, engineering, agronomy, and trade, bringing complementary
+            expertise across the business.
           </p>
         </div>
 

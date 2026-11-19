@@ -13,7 +13,7 @@ const stages = [
     name: "Untreated Bamboo Poles",
     category: "Raw Output",
     description:
-      "Freshly harvested culms from our 96-hectare FUNAAB farmland, matured 3–5 years for optimal fibre density. Delivered whole, straight from the grove.",
+      "Freshly harvested culms from our 96 hectares of cultivation land, matured 3–5 years for optimal fibre density. Delivered whole, straight from the grove.",
     specs: [
       "Diameters: 80–140 mm",
       "Lengths: up to 10 m",
@@ -142,9 +142,9 @@ const audiences = [
     ),
   },
   {
-    title: "Builders & Developers",
+    title: "Builders, Developers & Interior Designers",
     description:
-      "Treated poles, decking, and structural panels for residential and commercial projects — EUDR-compliant and deforestation-free by design.",
+      "Treated poles, decking, structural panels, and bamboo finishes for residential, commercial, and interior projects.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" d="M3 21h18M5 21V8l7-5 7 5v13M5 8h14M8 11v2m4-2v2m4-2v2m-8 2v2m4-2v2m4-2v2" />
@@ -154,7 +154,7 @@ const audiences = [
   {
     title: "International Buyers",
     description:
-      "Nigeria-origin bamboo with full chain-of-custody traceability. Ready for EU, UK, and US procurement standards — and competitive against China on price.",
+      "Nigeria-origin bamboo with chain-of-custody traceability, prepared for EU, UK, and US procurement requirements.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
         <circle cx="12" cy="12" r="9" />
@@ -190,7 +190,7 @@ export default function ProductsPage() {
             </h1>
             <p className="text-xl text-bamboo-600 leading-relaxed mb-8">
               Bamboostic operates a vertically integrated processing pipeline — from harvesting
-              on our 96-hectare FUNAAB farmland to finished boards ready for international
+              on our 96 hectares of cultivation land to finished boards ready for international
               buyers. Every stage is a supply point.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -379,14 +379,13 @@ export default function ProductsPage() {
               </h2>
               <p className="text-bamboo-200 leading-relaxed mb-4">
                 The EU Deforestation Regulation comes into full force in December 2026. Bamboo
-                is a grass — it regenerates from its root system without clearing a single
-                tree. Our FUNAAB farmland provides a clean, traceable chain of custody that
-                satisfies EUDR due-diligence requirements out of the box.
+                is a grass and regenerates from its root system. Our cultivation operations
+                are being organized with land-use and supply-chain records to support buyer
+                due diligence.
               </p>
               <p className="text-bamboo-200 leading-relaxed">
-                As Chinese exporters face US tariff headwinds and European buyers scramble to
-                verify supply chains, Nigeria-origin Bamboostic bamboo offers a compliant,
-                competitively priced alternative with no regulatory risk.
+                We are building documentation and traceability into sourcing and processing
+                to help buyers assess product origin and meet their procurement requirements.
               </p>
             </div>
             <div className="flex flex-col gap-4">

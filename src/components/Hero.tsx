@@ -78,7 +78,7 @@ export default function Hero() {
           <BrandLogo className="mb-6 w-56 max-w-full border border-bamboo-100 p-2 sm:w-64" />
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-bamboo-100 text-bamboo-700 text-sm font-medium mb-8">
             <span className="w-2 h-2 rounded-full bg-bamboo-500 animate-pulse" />
-            Nigeria&apos;s Pioneering Bamboo Company · Lagos &amp; Abeokuta
+            Nigeria&apos;s Pioneering Bamboo Company · Lagos · Ijebu, Ogun State
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold text-bamboo-900 leading-[1.1] tracking-tight mb-8">
@@ -119,7 +119,7 @@ export default function Hero() {
           <div className="mt-20 grid grid-cols-3 gap-8 max-w-lg">
             {[
               { value: "$79B", label: "Global Bamboo Market" },
-              { value: "96 ha", label: "Certified JV Farmland" },
+              { value: "96 ha", label: "Total Land" },
               { value: "20M+", label: "Nigeria Housing Deficit" },
             ].map((stat) => (
               <div key={stat.label}>

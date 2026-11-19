@@ -10,7 +10,7 @@ const footerLinks = {
   ],
   Company: [
     { label: "About Bamboostic", href: "/about" },
-    { label: "FUNAAB Joint Venture", href: "/about" },
+    { label: "Land & Cultivation", href: "/about" },
     { label: "Our Story", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
@@ -33,8 +33,8 @@ export default function Footer() {
               <BrandLogo className="w-64 max-w-full p-2" />
             </Link>
             <p className="text-bamboo-300 leading-relaxed max-w-sm mb-5">
-              Nigeria&apos;s vertically integrated bamboo company — from 96 ha of certified
-              farmland in Abeokuta to processed supply for manufacturers, builders,
+              Nigeria&apos;s vertically integrated bamboo company — from 96 hectares of land
+              to processed supply for manufacturers, builders,
               and international buyers worldwide.
             </p>
             <address className="not-italic text-sm text-bamboo-500 leading-relaxed mb-8">

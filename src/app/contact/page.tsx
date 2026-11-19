@@ -73,9 +73,9 @@ const contactMethods = [
         />
       </svg>
     ),
-    title: "Farm & Cultivation Sites",
-    detail: "FUNAAB, Abeokuta · Ago-Owu, Ogun State",
-    description: "~25 ha across two active sites — visits by appointment",
+    title: "Cultivation Location",
+    detail: "Ijebu, Ogun State",
+    description: "96 hectares of total land — visits by appointment",
   },
 ];
 
@@ -120,16 +120,12 @@ const faqs = [
     a: "Yes. Bamboostic is actively pursuing export markets — particularly Europe, the Middle East, and North America. Our bamboo is grown without deforestation, making it fully compliant with the EU Deforestation Regulation (EUDR) in force from December 2026. We handle export documentation and phytosanitary certification.",
   },
   {
-    q: "How does the FUNAAB joint venture work?",
-    a: "Narbattan Springs Ltd entered a joint venture with FUNAAB (Federal University of Agriculture, Abeokuta) to establish and manage bamboo farmland across a 96-hectare site. FUNAAB provides land and agricultural oversight; Narbattan provides capital, processing infrastructure, and commercial operations. We also operate a second active cultivation site at Ago-Owu, Ogun State — together accounting for approximately 25 hectares currently under cultivation. This JV structure validates our agronomic credentials and supports ongoing R&D.",
-  },
-  {
     q: "How can I invest in or partner with Bamboostic?",
     a: "We offer several partnership structures: financing a specific operation, setting up your own farm managed by Narbattan with an offtake agreement, establishing a standalone operation within the Bamboostic supply network, or proposing your own structure. Reach out via the form below and we will arrange a conversation.",
   },
   {
     q: "Are your products EUDR-compliant?",
-    a: "Yes — and inherently so. Bamboo is a grass, not a tree. Growing bamboo does not constitute deforestation under the EUDR. Our FUNAAB farmland has full land-use documentation. We are positioned to be a clean-supply alternative to Chinese exporters who face increasing compliance scrutiny.",
+    a: "Bamboo is a grass, not a tree, and its cultivation does not require forest clearing. We maintain land-use and supply-chain records to support buyer due diligence under applicable regulations.",
   },
 ];
 
@@ -214,8 +210,8 @@ export default function ContactPage() {
                     note: "Seeking raw or semi-processed bamboo inputs",
                   },
                   {
-                    label: "Builders & Developers",
-                    note: "Specification-grade bamboo for construction",
+                    label: "Builders, Developers & Interior Designers",
+                    note: "Specification-grade bamboo for construction and interior projects",
                   },
                   {
                     label: "International Buyers",
@@ -223,7 +219,7 @@ export default function ContactPage() {
                   },
                   {
                     label: "Investors & Partners",
-                    note: "Farm finance, JV structures, offtake agreements",
+                    note: "Cultivation finance, supply partnerships, and offtake agreements",
                   },
                 ].map((item) => (
                   <div key={item.label} className="flex items-start gap-3">

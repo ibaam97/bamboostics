@@ -7,24 +7,24 @@ import BrandLogo from "@/components/BrandLogo";
 
 export const metadata: Metadata = {
   title: "About — Bamboostic",
-  description: "Bamboostic is the consumer brand of Narbattan Springs Ltd — Nigeria's pioneering bamboo cultivation and processing company, building the future of sustainable materials from Lagos, Abeokuta and Ago-Owu.",
+  description: "Bamboostic is the consumer brand of Narbattan Springs Ltd — Nigeria's pioneering bamboo cultivation and processing company, building the future of sustainable materials from Lagos, Abeokuta, Ago-Owu and Ijebu.",
 };
 
 const timeline = [
   {
     year: "2022",
-    title: "Research & Development Begins",
+    title: "R&D Begins",
     description: "Narbattan Springs Ltd begins intensive R&D and cultivation trials, exploring bamboo as a vertically integrated industrial crop with real commercial potential for Nigeria and export markets.",
   },
   {
     year: "2025 — Q1",
     title: "First Farm Sites Established",
-    description: "Approximately 25 hectares brought under active bamboo cultivation at two sites — FUNAAB, Abeokuta and Ago-Owu, Ogun State. Processing trials underway, confirming commercial-grade output quality.",
+    description: "Bamboo cultivation is established at sites in Abeokuta and Ogun State. Processing trials are underway to confirm commercial-grade output quality.",
   },
   {
     year: "Aug 2025",
-    title: "96-Hectare JV Signed at FUNAAB",
-    description: "A landmark joint venture agreement is signed for 96 hectares of farmland at the Federal University of Agriculture, Abeokuta — the operational heartland of the Bamboostic model. 35,000+ culms now ready for harvest.",
+    title: "96 Hectares Secured",
+    description: "Bamboostic secures a total of 96 hectares of land for bamboo cultivation, supporting the development of its integrated growing and processing model.",
   },
   {
     year: "2026",
@@ -34,12 +34,6 @@ const timeline = [
 ];
 
 const problems = [
-  {
-    stat: "₦30B+",
-    label: "Castor oil Nigeria imports annually",
-    description:
-      "Despite being the world's third-largest castor seed producer, Nigeria imports over ₦30 billion of castor oil derivatives each year — a direct import substitution opportunity Bamboostic is positioned to capture.",
-  },
   {
     stat: "10B",
     label: "Net trees lost globally every year",
@@ -77,9 +71,9 @@ const pillars = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
       </svg>
     ),
-    title: "Import Substitution",
+    title: "Local Materials Production",
     description:
-      "Nigeria imports materials it has the natural capacity to produce at scale. Bamboostic directly displaces imported timber alternatives and castor oil derivatives with domestically produced, often superior, products.",
+      "Bamboostic cultivates and processes bamboo in Nigeria, building domestic production capability from raw material through finished goods.",
   },
   {
     icon: (
@@ -89,7 +83,7 @@ const pillars = [
     ),
     title: "Export Ready",
     description:
-      "Processed bamboo strips and boards meet international quality standards. With US tariffs on Chinese furniture rising sharply in 2025 and buyers actively seeking alternative suppliers, Bamboostic is positioned to enter global supply chains.",
+      "Processed bamboo strips and boards are being prepared for international buyers with product specifications, traceability, and export documentation.",
   },
   {
     icon: (
@@ -97,9 +91,9 @@ const pillars = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
       </svg>
     ),
-    title: "Agroforestry Innovation",
+    title: "Regenerative Cultivation",
     description:
-      "Our castor-bamboo intercropping model at FUNAAB generates short-term annual cash flow from castor while building long-term bamboo inventory — a flagship model for industrial agroforestry designed to scale across Southwest Nigeria.",
+      "Bamboo regrows from established root systems after harvest and does not require annual replanting, supporting a renewable long-term supply when cultivated responsibly.",
   },
 ];
 
@@ -120,7 +114,7 @@ export default function AboutPage() {
             </h1>
             <p className="text-xl text-bamboo-600 leading-relaxed">
               Bamboostic is the consumer brand of Narbattan Springs Ltd — a vertically integrated
-              bamboo cultivation and processing company operating from Lagos, Abeokuta and Ago-Owu, built to
+              bamboo cultivation and processing company operating in Lagos, Abeokuta, Ago-Owu and Ijebu, built to
               serve Nigeria&apos;s industrial demand and position Africa in a $79 billion global market.
             </p>
           </div>
@@ -135,7 +129,7 @@ export default function AboutPage() {
               The Problem
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-6">
-              The World Has a Timber Problem. Nigeria Has It Worse.
+              A Timber Challenge and a Local Opportunity.
             </h2>
             <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
               Multiple converging crises are creating urgent, structural demand for bamboo — and Nigeria
@@ -207,10 +201,10 @@ export default function AboutPage() {
               Our Approach
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-6">
-              What Sets Bamboostic Apart
+              An Integrated Approach
             </h2>
             <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
-              Four structural advantages that no Nigerian competitor currently replicates at our scale.
+              Cultivation, processing, and product development work together within one business model.
             </p>
           </div>
 
@@ -251,7 +245,7 @@ export default function AboutPage() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { value: "96 ha", label: "JV Farmland at FUNAAB" },
+              { value: "96 ha", label: "Total Land" },
               { value: "35,000+", label: "Culms Ready to Harvest" },
               { value: "~1M m", label: "Bamboo Strip Ready" },
               { value: "₦600M+", label: "Independent Valuation" },
@@ -272,7 +266,7 @@ export default function AboutPage() {
             Ready to Partner With Us?
           </h2>
           <p className="text-lg text-bamboo-600 mb-8">
-            Whether you&apos;re a manufacturer, procurement buyer, developer, or investor —
+            Whether you&apos;re a manufacturer, procurement buyer, interior designer, developer, or investor —
             we&apos;re open to discussion.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
