@@ -12,9 +12,9 @@ const pillars = [
   },
   {
     stat: "EUDR",
-    statLabel: "Compliant — inherently",
+    statLabel: "100% bamboo out of wood scope",
     title: "Bamboo Is a Grass, Not a Tree",
-    body: "The EU Deforestation Regulation restricts imports tied to deforestation. Bamboo is classified as a grass, and its cultivation does not require forest clearing. Bamboostic is building land-use and supply-chain records to support buyer due diligence.",
+    body: "The EU Deforestation Regulation restricts forest-risk timber imports from 30 December 2026 (June 2027 for smaller firms). Because bamboo is classified as a woody grass, 100% bamboo products fall outside the EUDR's regulated wood scope, though Bamboostic still keeps land-use and supply-chain records to support buyer due diligence.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
@@ -22,10 +22,10 @@ const pillars = [
     ),
   },
   {
-    stat: "$122B",
-    statLabel: "Africa carbon market by 2033",
+    stat: "$120B+",
+    statLabel: "ACMI 2050 Africa target",
     title: "Carbon Credits as a Revenue Stream",
-    body: "Africa's voluntary carbon market is projected to grow from $15 billion today to $122 billion by 2033. Bamboostic is exploring whether its cultivation operations can qualify for verified carbon credits as a potential supplementary revenue stream alongside product sales.",
+    body: "The Africa Carbon Markets Initiative (ACMI) targets $6 billion in annual carbon-market revenue for Africa by 2030 and over $120 billion by 2050 (alongside $22 billion in global carbon-project and offtake capital commitments recorded in 2025). Bamboostic is exploring whether its cultivation operations can qualify for verified carbon credits as a potential supplementary revenue stream alongside product sales.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
@@ -43,13 +43,13 @@ export default function Sustainability() {
           <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
             Sustainability & ESG
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-5">
+          <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-5">
             Clean Supply. Carbon Returns.{" "}
             <span className="text-bamboo-600">Compliance Built In.</span>
           </h2>
           <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
             Bamboostic&apos;s ESG credentials are not retrofitted onto a legacy
-            operation — they are structural properties of the crop itself and the
+            operation. They come directly from how bamboo grows and how we run
             way we farm it.
           </p>
         </div>
@@ -88,7 +88,7 @@ export default function Sustainability() {
         <div className="mt-12 p-6 rounded-2xl bg-bamboo-900 text-center">
           <p className="text-bamboo-300 text-sm leading-relaxed max-w-2xl mx-auto">
             Narbattan Springs Ltd is pursuing gasification infrastructure as a
-            downstream extension — converting bamboo waste into clean energy as
+            downstream extension, turning bamboo offcuts and waste into clean energy as
             part of a zero-waste processing model.
           </p>
         </div>

@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { EnquiryCartProvider } from "@/components/EnquiryCartContext";
+import EnquiryDrawer from "@/components/EnquiryDrawer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bamboostic — Premium Sustainable Bamboo Products",
+  title: "Bamboostic | Sustainable Bamboo Products & Materials",
   description:
     "From thriving bamboo groves to premium raw materials and beautifully finished products. We grow, harvest, and craft bamboo with respect for the earth.",
 };
@@ -30,9 +32,12 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+        <EnquiryCartProvider>
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+          <EnquiryDrawer />
+        </EnquiryCartProvider>
       </body>
     </html>
   );

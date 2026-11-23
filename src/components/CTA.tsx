@@ -1,44 +1,39 @@
 import Link from "next/link";
 
-const partnerTypes = [
-  { label: "Finance an operation", note: "Fund a processing line or harvest cycle with a defined return" },
-  { label: "Set up your own farm", note: "Managed by Narbattan, with an exclusive offtake agreement" },
-  { label: "Join the supply network", note: "Standalone operation within the Bamboostic ecosystem" },
-  { label: "Propose your own structure", note: "We are open to conversations we haven't had yet" },
+const highlights = [
+  { label: "Ready-to-order products", note: "Doors, shelving, screens, homeware, and bamboo materials" },
+  { label: "Custom project specs", note: "Tailored sizes, finishes, and architectural joinery" },
+  { label: "Bulk & B2B supply", note: "Consistent strips, slats, and treated poles for builders & makers" },
+  { label: "Export ready", note: "Traceable, EUDR-exempt Nigerian bamboo with documentation" },
 ];
 
 export default function CTA() {
   return (
-    <section className="py-24">
+    <section className="py-20">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="relative rounded-3xl overflow-hidden bg-bamboo-900 px-8 py-20 md:px-16 md:py-24">
+        <div className="relative rounded-3xl overflow-hidden bg-bamboo-900 px-8 py-16 md:px-16 md:py-20">
           {/* Decorative circles */}
           <div className="absolute top-0 right-0 w-96 h-96 bg-bamboo-800 rounded-full -translate-y-1/2 translate-x-1/2" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-bamboo-800 rounded-full translate-y-1/2 -translate-x-1/2" />
 
           <div className="relative z-10 max-w-4xl mx-auto">
             {/* Header */}
-            <div className="text-center mb-14">
-              <span className="inline-block px-4 py-1.5 bg-bamboo-700 text-bamboo-200 rounded-full text-sm font-medium mb-5">
-                Partner With Us
-              </span>
-              <h2 className="text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
-                The Bamboo Industry Is Being
-                <br />
-                <span className="text-bamboo-400">Built Right Now.</span>
+            <div className="text-center mb-12">
+              <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 leading-tight">
+                Ready to Order or Specify{" "}
+                <span className="text-bamboo-300">Bamboostic?</span>
               </h2>
-              <p className="text-lg text-bamboo-300 max-w-2xl mx-auto leading-relaxed">
-                Narbattan Springs Ltd is Nigeria&apos;s first vertically integrated bamboo company.
-                We are early — which means the opportunity to shape the supply chain, secure
-                offtake, or deploy capital is still open.
+              <p className="text-base md:text-lg text-bamboo-100 max-w-2xl mx-auto leading-relaxed">
+                Browse our available products and raw materials, or send us your project
+                requirements for a fast quote.
               </p>
             </div>
 
-            {/* Partner structures */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
-              {partnerTypes.map((type) => (
+            {/* Highlights */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+              {highlights.map((item) => (
                 <div
-                  key={type.label}
+                  key={item.label}
                   className="flex items-start gap-3 bg-bamboo-800 rounded-2xl px-6 py-5"
                 >
                   <div className="w-5 h-5 rounded-full bg-bamboo-500 flex items-center justify-center shrink-0 mt-0.5">
@@ -47,8 +42,8 @@ export default function CTA() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-white">{type.label}</p>
-                    <p className="text-xs text-bamboo-400 mt-0.5">{type.note}</p>
+                    <p className="text-sm font-semibold text-white">{item.label}</p>
+                    <p className="text-xs text-bamboo-100 mt-0.5">{item.note}</p>
                   </div>
                 </div>
               ))}
@@ -57,18 +52,28 @@ export default function CTA() {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
-                href="/contact"
-                className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-bamboo-900 bg-white rounded-full hover:bg-bamboo-50 transition-all duration-300 shadow-lg hover:-translate-y-0.5"
+                href="/catalogue"
+                className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-bamboo-900 bg-white rounded-full hover:bg-bamboo-50 transition-all duration-300 shadow-lg hover:-translate-y-0.5"
               >
-                Start a Conversation
+                Browse Products
               </Link>
               <Link
-                href="/about"
-                className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white border-2 border-bamboo-400 rounded-full hover:bg-bamboo-800 transition-all duration-300 hover:-translate-y-0.5"
+                href="/contact"
+                className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white border-2 border-bamboo-400 rounded-full hover:bg-bamboo-800 transition-all duration-300 hover:-translate-y-0.5"
               >
-                Our Full Story
+                Request a Quote
               </Link>
             </div>
+
+            <p className="mt-8 text-center text-sm text-bamboo-100">
+              Looking to invest or partner on cultivation and supply?{" "}
+              <Link
+                href="/about#invest"
+                className="font-semibold text-white underline underline-offset-4 hover:text-bamboo-200 transition-colors"
+              >
+                Explore partnership options
+              </Link>
+            </p>
           </div>
         </div>
       </div>

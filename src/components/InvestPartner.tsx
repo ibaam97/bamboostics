@@ -5,35 +5,35 @@ const models = [
     number: "01",
     title: "Finance an Operation",
     description:
-      "Back a specific processing line or harvest cycle with a defined return profile and agreed repayment timeline. The capital goes into a named operation — strip processing, pole treatment, or a full harvest cycle — with clear inputs, outputs, and duration.",
+      "Back a specific processing line or harvest cycle with a defined return profile and agreed repayment timeline. Your capital goes into a specific operation, such as strip processing, pole treatment, or a full harvest cycle, with clear inputs, outputs, and timelines.",
     suitedFor: ["Private investors", "Family offices", "Impact funds"],
   },
   {
     number: "02",
     title: "Set Up Your Own Farm",
     description:
-      "You provide land or capital. Narbattan plants, manages, and harvests. You receive an exclusive offtake agreement and a negotiated share of processed output. Full technical and operational management handled by Narbattan Springs Ltd — you own the asset, we run it.",
+      "You provide land or capital. Narbattan plants, manages, and harvests. You receive an exclusive offtake agreement and a negotiated share of processed output. Narbattan Springs Ltd handles all technical and day-to-day management: you own the asset, and we run it.",
     suitedFor: ["Landowners", "Agricultural investors", "Diaspora capital"],
   },
   {
     number: "03",
     title: "Join the Supply Network",
     description:
-      "Establish your own bamboo operation — cultivation, processing, or both — within the Bamboostic supply ecosystem. We provide the technical blueprint, market access, and procurement aggregation. You remain independently owned and operated, with Bamboostic as your market channel.",
+      "Set up your own bamboo cultivation or processing operation within the Bamboostic supply network. We provide the technical blueprint, market access, and procurement aggregation. You remain independently owned and operated, with Bamboostic as your market channel.",
     suitedFor: ["Agribusiness operators", "Cooperatives", "Entrepreneurs"],
   },
   {
     number: "04",
     title: "Propose Your Own Structure",
     description:
-      "Distribution partnerships, export joint ventures, OEM supply agreements, carbon credit co-development — if none of the above fits what you have in mind, tell us what does. We are at an early enough stage to shape arrangements around the right partner, not just the most familiar template.",
+      "Distribution partnerships, export joint ventures, OEM supply agreements, or carbon credit projects. If none of the options above fit what you have in mind, tell us what you're looking for. We are at an early enough stage to shape arrangements around the right partner, not just the most familiar template.",
     suitedFor: ["Strategic partners", "Export buyers", "Anyone with a better idea"],
   },
 ];
 
 export default function InvestPartner() {
   return (
-    <section className="py-24 bg-cream">
+    <section id="invest" className="py-24 bg-cream">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Dark card wrapper */}
         <div className="bg-bamboo-900 rounded-3xl px-8 py-16 md:px-16">
@@ -42,7 +42,7 @@ export default function InvestPartner() {
             <span className="inline-block px-4 py-1.5 bg-bamboo-800 text-bamboo-300 rounded-full text-sm font-medium mb-5">
               Invest &amp; Partner
             </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-5">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-5">
               Four Ways to Be Part of{" "}
               <span className="text-bamboo-400">
                 Nigeria&apos;s Bamboo Story.
@@ -51,7 +51,7 @@ export default function InvestPartner() {
             <p className="text-lg text-bamboo-300 max-w-2xl mx-auto">
               Narbattan Springs Ltd is building the first vertically integrated
               bamboo operation in Nigeria. The window to structure involvement
-              on favourable terms is open now — before the commercial scale is
+              on good terms is open now, before full commercial scale is
               fully established.
             </p>
           </div>
@@ -106,7 +106,7 @@ export default function InvestPartner() {
                 {
                   step: "3",
                   label: "Agree the terms",
-                  note: "We work through the structure together — no pressure, no templates forced onto situations they do not fit.",
+                  note: "We work through the structure together, with no pressure and no rigid one-size-fits-all terms.",
                 },
               ].map((s) => (
                 <div key={s.step} className="flex gap-4 items-start">

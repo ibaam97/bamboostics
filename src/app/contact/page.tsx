@@ -1,210 +1,80 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact — Bamboostic",
+  title: "Contact | Bamboostic",
   description:
-    "Get in touch with Bamboostic — Narbattan Springs Ltd. Supply enquiries, export partnerships, investment discussions, and farm visits.",
+    "Get in touch with Bamboostic (Narbattan Springs Ltd) for product orders, supply enquiries, export partnerships, investment discussions, and farm visits.",
 };
-
-const contactMethods = [
-  {
-    icon: (
-      <svg
-        className="w-6 h-6"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
-        />
-      </svg>
-    ),
-    title: "Email",
-    detail: "info@nabattansprings.com",
-    description: "For supply, export, investment, and general enquiries",
-  },
-  {
-    icon: (
-      <svg
-        className="w-6 h-6"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"
-        />
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"
-        />
-      </svg>
-    ),
-    title: "Lagos Office",
-    detail: "10, Memunat Ayodeji Crescent",
-    description: "Oregun, Lagos, Nigeria",
-  },
-  {
-    icon: (
-      <svg
-        className="w-6 h-6"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M2.25 21l1.5-4.5m0 0A9 9 0 1118.75 5.25M3.75 16.5A9 9 0 005.25 18.75m13.5-13.5a9 9 0 010 12.75"
-        />
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M9 12l2 2 4-4"
-        />
-      </svg>
-    ),
-    title: "Cultivation Location",
-    detail: "Ijebu, Ogun State",
-    description: "96 hectares of total land — visits by appointment",
-  },
-];
-
-const enquiryTypes = [
-  {
-    value: "",
-    label: "Select enquiry type",
-  },
-  {
-    value: "supply",
-    label: "Supply & Procurement",
-  },
-  {
-    value: "export",
-    label: "Export & International Trade",
-  },
-  {
-    value: "investment",
-    label: "Partnership & Investment",
-  },
-  {
-    value: "visit",
-    label: "Farm / Facility Visit",
-  },
-  {
-    value: "general",
-    label: "General Enquiry",
-  },
-];
 
 const faqs = [
   {
     q: "What products are available for commercial supply?",
-    a: "We supply across seven processing stages — from raw untreated poles and treated whole bamboo through to precision-cut strips, solid laminated boards, strand-woven panels, and finished products. Each stage suits different manufacturing or construction applications. Visit our Products page for full specifications.",
+    a: "We supply across seven processing stages, from raw untreated poles and treated whole bamboo through to precision-cut strips, solid laminated boards, strand-woven panels, and finished products. Each stage suits different manufacturing or construction applications. Visit our Products page for full specifications.",
   },
   {
     q: "What is the minimum order quantity?",
-    a: "MOQs depend on product stage and form. We work primarily with B2B buyers and are happy to discuss volume requirements and lead times directly. Send us an enquiry with your specification and we will respond within one business day.",
+    a: "MOQs depend on product stage and form. We work with both individual buyers and B2B procurement teams and are happy to discuss volume requirements and lead times directly. Send us an enquiry and we will respond within two business days.",
   },
   {
     q: "Do you export internationally?",
-    a: "Yes. Bamboostic is actively pursuing export markets — particularly Europe, the Middle East, and North America. Our bamboo is grown without deforestation, making it fully compliant with the EU Deforestation Regulation (EUDR) in force from December 2026. We handle export documentation and phytosanitary certification.",
+    a: "Yes. Bamboostic is actively serving export enquiries across Europe, the Middle East, and North America. Pure bamboo is botanically a woody grass excluded from the EU Deforestation Regulation (EUDR) wood scope (taking effect 30 December 2026 for large and medium operators), and we maintain land-use traceability, export documentation, and phytosanitary certification.",
   },
   {
     q: "How can I invest in or partner with Bamboostic?",
-    a: "We offer several partnership structures: financing a specific operation, setting up your own farm managed by Narbattan with an offtake agreement, establishing a standalone operation within the Bamboostic supply network, or proposing your own structure. Reach out via the form below and we will arrange a conversation.",
+    a: "We offer several partnership structures: financing a specific operation, setting up your own farm managed by Narbattan with an offtake agreement, establishing a standalone operation within the Bamboostic supply network, or proposing your own structure. Reach out via the form above and we will arrange a conversation.",
   },
   {
-    q: "Are your products EUDR-compliant?",
-    a: "Bamboo is a grass, not a tree, and its cultivation does not require forest clearing. We maintain land-use and supply-chain records to support buyer due diligence under applicable regulations.",
+    q: "How does the EUDR affect your bamboo products?",
+    a: "Bamboo is a grass, not a tree, and its cultivation does not require forest clearing. Under EU Delegated Regulation (EU) 2026/2102, 100% bamboo products are excluded from the EUDR's regulated wood scope, meaning importers do not face timber due-diligence filing obligations on pure bamboo items. Even so, we maintain land-use and supply-chain records to support buyer ESG due diligence.",
   },
 ];
 
 export default function ContactPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="pt-32 pb-16 bg-linear-to-b from-bamboo-50 to-cream">
+      {/* Hero + Form + Details */}
+      <section className="pt-28 pb-16 bg-linear-to-b from-bamboo-50 to-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
-              Get in Touch
-            </span>
-            <h1 className="text-5xl md:text-6xl font-bold text-bamboo-900 mb-6 leading-tight">
-              Let&apos;s Start a
-              <br />
-              Conversation.
-            </h1>
-            <p className="text-xl text-bamboo-600 leading-relaxed">
-              Whether you are sourcing bamboo at scale, exploring a partnership,
-              or looking to invest — we want to hear from you. We respond to
-              every serious enquiry within one business day.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Methods */}
-      <section className="py-12 bg-cream">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {contactMethods.map((method) => (
-              <div
-                key={method.title}
-                className="p-8 rounded-3xl bg-white border border-bamboo-100 hover:border-bamboo-200 hover:shadow-lg transition-all duration-300"
-              >
-                <div className="w-12 h-12 rounded-2xl bg-bamboo-100 text-bamboo-600 flex items-center justify-center mb-5">
-                  {method.icon}
-                </div>
-                <h3 className="text-sm font-bold uppercase tracking-widest text-bamboo-500 mb-2">
-                  {method.title}
-                </h3>
-                <p className="text-bamboo-900 font-semibold mb-1">
-                  {method.detail}
-                </p>
-                <p className="text-sm text-bamboo-500">{method.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Form + Info */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-            {/* Info */}
-            <div>
-              <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
-                Send a Message
-              </span>
-              <h2 className="text-4xl font-bold text-bamboo-900 mb-5 leading-tight">
-                Tell us what you need.
-                <br />
-                <span className="text-bamboo-500">We will take it from there.</span>
-              </h2>
-              <p className="text-bamboo-600 leading-relaxed mb-8">
-                Use the form to tell us about your supply requirement, export
-                interest, investment enquiry, or anything else. The more context
-                you give us, the faster we can come back to you with something
-                useful.
+          <div className="grid grid-cols-1 lg:grid-cols-12 lg:grid-rows-[auto_1fr] gap-8 lg:gap-x-12 lg:gap-y-6 items-start">
+            {/* Intro */}
+            <div className="lg:col-span-5 lg:col-start-1 lg:row-start-1">
+              <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-4 leading-tight">
+                Let&apos;s Start a Conversation.
+              </h1>
+              <p className="text-base md:text-lg text-bamboo-600 leading-relaxed">
+                Ready to place an order, request custom sizing, or discuss bulk supply and
+                partnerships? We&apos;d love to hear from you. We respond to every serious enquiry
+                within two business days.
               </p>
+            </div>
 
+            {/* Form (directly under intro on mobile, right column on desktop) */}
+            <div className="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2">
+              <Suspense
+                fallback={
+                  <div className="bg-cream rounded-3xl p-8 md:p-10 border border-bamboo-100 text-sm text-bamboo-600">
+                    Loading form...
+                  </div>
+                }
+              >
+                <ContactForm />
+              </Suspense>
+            </div>
+
+            {/* Left Column Details: Who reaches out + Locations + Email */}
+            <div className="lg:col-span-5 lg:col-start-1 lg:row-start-2 space-y-5">
               {/* Who should reach out */}
-              <div className="bg-sage rounded-2xl p-8 space-y-5">
-                <h3 className="font-bold text-bamboo-900">
+              <div className="bg-sage rounded-2xl p-6 space-y-4">
+                <h2 className="font-bold text-bamboo-900">
                   Who reaches out to us
-                </h3>
+                </h2>
                 {[
+                  {
+                    label: "Homeowners & Interior Buyers",
+                    note: "Ordering doors, furniture, screens, and bamboo homeware",
+                  },
                   {
                     label: "Manufacturers & OEMs",
                     note: "Seeking raw or semi-processed bamboo inputs",
@@ -215,7 +85,7 @@ export default function ContactPage() {
                   },
                   {
                     label: "International Buyers",
-                    note: "Export procurement, EUDR-compliant supply chains",
+                    note: "Export procurement, traceable deforestation-free supply chains",
                   },
                   {
                     label: "Investors & Partners",
@@ -247,115 +117,78 @@ export default function ContactPage() {
                   </div>
                 ))}
               </div>
-            </div>
 
-            {/* Form */}
-            <div className="bg-cream rounded-3xl p-8 md:p-10 border border-bamboo-100">
-              <form className="space-y-6">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label
-                      htmlFor="name"
-                      className="block text-sm font-medium text-bamboo-800 mb-2"
-                    >
-                      Full Name
-                    </label>
-                    <input
-                      type="text"
-                      id="name"
-                      className="w-full px-4 py-3 rounded-xl border border-bamboo-200 bg-white text-bamboo-900 placeholder-bamboo-400 focus:outline-none focus:ring-2 focus:ring-bamboo-500 focus:border-transparent transition-all"
-                      placeholder="Your name"
-                    />
+              {/* Locations: 1 row, 2 columns */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="p-5 rounded-2xl bg-white border border-bamboo-100">
+                  <div className="w-9 h-9 rounded-xl bg-bamboo-100 text-bamboo-600 flex items-center justify-center mb-3">
+                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                    </svg>
                   </div>
-                  <div>
-                    <label
-                      htmlFor="company"
-                      className="block text-sm font-medium text-bamboo-800 mb-2"
-                    >
-                      Company / Organisation
-                    </label>
-                    <input
-                      type="text"
-                      id="company"
-                      className="w-full px-4 py-3 rounded-xl border border-bamboo-200 bg-white text-bamboo-900 placeholder-bamboo-400 focus:outline-none focus:ring-2 focus:ring-bamboo-500 focus:border-transparent transition-all"
-                      placeholder="Optional"
-                    />
+                  <h3 className="text-xs font-bold uppercase tracking-widest text-bamboo-500 mb-1">
+                    Lagos Office
+                  </h3>
+                  <p className="text-sm font-semibold text-bamboo-900">
+                    10, Memunat Ayodeji Crescent
+                  </p>
+                  <p className="text-xs text-bamboo-500 mt-0.5">
+                    Oregun, Lagos, Nigeria
+                  </p>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-white border border-bamboo-100">
+                  <div className="w-9 h-9 rounded-xl bg-bamboo-100 text-bamboo-600 flex items-center justify-center mb-3">
+                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21l1.5-4.5m0 0A9 9 0 1118.75 5.25M3.75 16.5A9 9 0 005.25 18.75m13.5-13.5a9 9 0 010 12.75" />
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4" />
+                    </svg>
                   </div>
+                  <h3 className="text-xs font-bold uppercase tracking-widest text-bamboo-500 mb-1">
+                    Cultivation Location
+                  </h3>
+                  <p className="text-sm font-semibold text-bamboo-900">
+                    Ijebu, Ogun State
+                  </p>
+                  <p className="text-xs text-bamboo-500 mt-0.5">
+                    96 hectares of farmland, visits by appointment
+                  </p>
                 </div>
+              </div>
 
-                <div>
-                  <label
-                    htmlFor="email"
-                    className="block text-sm font-medium text-bamboo-800 mb-2"
-                  >
-                    Email Address
-                  </label>
-                  <input
-                    type="email"
-                    id="email"
-                    className="w-full px-4 py-3 rounded-xl border border-bamboo-200 bg-white text-bamboo-900 placeholder-bamboo-400 focus:outline-none focus:ring-2 focus:ring-bamboo-500 focus:border-transparent transition-all"
-                    placeholder="you@company.com"
-                  />
+              {/* Wide Email Card */}
+              <a
+                href="mailto:info@nabattansprings.com"
+                className="flex items-center gap-4 p-5 rounded-2xl bg-white border border-bamboo-100 hover:border-bamboo-300 hover:shadow-md transition-all"
+              >
+                <div className="w-10 h-10 rounded-xl bg-bamboo-100 text-bamboo-600 flex items-center justify-center shrink-0">
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                  </svg>
                 </div>
-
-                <div>
-                  <label
-                    htmlFor="enquiry"
-                    className="block text-sm font-medium text-bamboo-800 mb-2"
-                  >
-                    Enquiry Type
-                  </label>
-                  <select
-                    id="enquiry"
-                    className="w-full px-4 py-3 rounded-xl border border-bamboo-200 bg-white text-bamboo-900 focus:outline-none focus:ring-2 focus:ring-bamboo-500 focus:border-transparent transition-all"
-                  >
-                    {enquiryTypes.map((t) => (
-                      <option key={t.value} value={t.value}>
-                        {t.label}
-                      </option>
-                    ))}
-                  </select>
+                <div className="min-w-0">
+                  <p className="text-xs font-bold uppercase tracking-widest text-bamboo-500">
+                    Email
+                  </p>
+                  <p className="text-sm font-semibold text-bamboo-900 truncate">
+                    info@nabattansprings.com
+                  </p>
+                  <p className="text-xs text-bamboo-500 mt-0.5">
+                    For product orders, supply, export, investment, and general enquiries
+                  </p>
                 </div>
-
-                <div>
-                  <label
-                    htmlFor="message"
-                    className="block text-sm font-medium text-bamboo-800 mb-2"
-                  >
-                    Message
-                  </label>
-                  <textarea
-                    id="message"
-                    rows={5}
-                    className="w-full px-4 py-3 rounded-xl border border-bamboo-200 bg-white text-bamboo-900 placeholder-bamboo-400 focus:outline-none focus:ring-2 focus:ring-bamboo-500 focus:border-transparent transition-all resize-none"
-                    placeholder="Tell us about your requirement, project, or question…"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="w-full px-8 py-4 bg-bamboo-600 text-white font-semibold rounded-xl hover:bg-bamboo-700 transition-all duration-300 shadow-lg hover:shadow-xl"
-                >
-                  Send Enquiry
-                </button>
-
-                <p className="text-xs text-bamboo-400 text-center">
-                  Narbattan Springs Ltd · Bamboostic · Lagos, Nigeria
-                </p>
-              </form>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section id="faq" className="py-24 bg-cream">
+      <section id="faq" className="py-20 bg-cream">
         <div className="max-w-4xl mx-auto px-6 lg:px-8">
-          <div className="mb-14">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
-              FAQ
-            </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900">
+          <div className="mb-12">
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900">
               Common Questions
             </h2>
           </div>

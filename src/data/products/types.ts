@@ -9,9 +9,14 @@ export interface ProductImage {
   alt: string;
 }
 
+export type ProductStatus = "available" | "upcoming";
+
 export interface Product {
   slug: string;
   name: string;
+  category: string;
+  status: ProductStatus;
+  featured?: boolean;
   tagline: string;
   shortDescription: string;
   /** Meta description derived from the short description, kept under 160 characters. */
