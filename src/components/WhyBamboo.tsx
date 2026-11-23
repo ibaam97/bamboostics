@@ -19,7 +19,7 @@ const reasons = [
     stat: "Dec 2026",
     title: "EUDR Changes the Rules",
     description:
-      "The EU Deforestation Regulation comes into full force in December 2026, requiring supply-chain due diligence for forest-risk commodities. Bamboo is a grass, and Bamboostic is building traceability and land-use documentation into its supply chain.",
+      "The EU Deforestation Regulation begins enforcement on 30 December 2026 (June 2027 for micro and small enterprises), requiring due diligence for regulated timber. Bamboo is a woody grass excluded from the EUDR wood scope, and Bamboostic is building traceability and land-use documentation into its supply chain.",
   },
   {
     icon: (
@@ -30,7 +30,7 @@ const reasons = [
     stat: "20M+",
     title: "Nigeria Needs 20 Million Homes",
     description:
-      "Nigeria's housing deficit stands at over 20 million units — a ₦6.5 trillion construction opportunity. Bamboo reaches harvestable maturity in 3–5 years and can be sourced within Nigeria, offering a renewable material option for construction.",
+      "Nigeria's housing deficit stands at over 20 million units, underpinning a construction industry that contributed ~₦6.5 trillion to GDP in 2024. Reaching harvestable maturity in 3–5 years, locally grown bamboo offers a renewable material option for Nigerian construction.",
   },
   {
     icon: (
@@ -38,10 +38,10 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
       </svg>
     ),
-    stat: "$122B",
-    title: "Carbon Credentials, Real Returns",
+    stat: "$120B+",
+    title: "Carbon Credentials, Real Potential",
     description:
-      "Bamboo regrows from established root systems after harvest. Africa's carbon market is forecast to grow from $15B to $122B by 2033, creating potential opportunities for cultivation projects that can demonstrate and verify their climate impact.",
+      "Bamboo regrows from established root systems after harvest. The Africa Carbon Markets Initiative (ACMI) targets $6B in annual revenue by 2030 and $120B+ by 2050, creating potential long-term opportunities for cultivation projects that can demonstrate and verify their climate impact.",
   },
 ];
 
@@ -53,11 +53,11 @@ export default function WhyBamboo() {
           <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
             The Case for Bamboo
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-6">
+          <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
             Four Reasons the Market is Moving
           </h2>
           <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
-            Bamboo isn&apos;t a trend — it&apos;s a structural shift in global materials supply.
+            Bamboo isn&apos;t a passing trend; it is a long-term shift in how the world sources building materials.
             Regulation, geopolitics, and a 20-million-home deficit are all pointing the same direction.
           </p>
         </div>

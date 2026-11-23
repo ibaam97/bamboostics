@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact — Bamboostic",
+  title: "Contact | Bamboostic",
   description:
-    "Get in touch with Bamboostic — Narbattan Springs Ltd. Supply enquiries, export partnerships, investment discussions, and farm visits.",
+    "Get in touch with Bamboostic (Narbattan Springs Ltd) for supply enquiries, export partnerships, investment discussions, and farm visits.",
 };
 
 const contactMethods = [
@@ -75,7 +75,7 @@ const contactMethods = [
     ),
     title: "Cultivation Location",
     detail: "Ijebu, Ogun State",
-    description: "96 hectares of total land — visits by appointment",
+    description: "96 hectares of farmland, visits by appointment",
   },
 ];
 
@@ -109,7 +109,7 @@ const enquiryTypes = [
 const faqs = [
   {
     q: "What products are available for commercial supply?",
-    a: "We supply across seven processing stages — from raw untreated poles and treated whole bamboo through to precision-cut strips, solid laminated boards, strand-woven panels, and finished products. Each stage suits different manufacturing or construction applications. Visit our Products page for full specifications.",
+    a: "We supply across seven processing stages, from raw untreated poles and treated whole bamboo through to precision-cut strips, solid laminated boards, strand-woven panels, and finished products. Each stage suits different manufacturing or construction applications. Visit our Products page for full specifications.",
   },
   {
     q: "What is the minimum order quantity?",
@@ -117,15 +117,15 @@ const faqs = [
   },
   {
     q: "Do you export internationally?",
-    a: "Yes. Bamboostic is actively pursuing export markets — particularly Europe, the Middle East, and North America. Our bamboo is grown without deforestation, making it fully compliant with the EU Deforestation Regulation (EUDR) in force from December 2026. We handle export documentation and phytosanitary certification.",
+    a: "Yes. Bamboostic is actively serving export enquiries across Europe, the Middle East, and North America. Pure bamboo is botanically a woody grass excluded from the EU Deforestation Regulation (EUDR) wood scope (taking effect 30 December 2026 for large and medium operators), and we maintain land-use traceability, export documentation, and phytosanitary certification.",
   },
   {
     q: "How can I invest in or partner with Bamboostic?",
     a: "We offer several partnership structures: financing a specific operation, setting up your own farm managed by Narbattan with an offtake agreement, establishing a standalone operation within the Bamboostic supply network, or proposing your own structure. Reach out via the form below and we will arrange a conversation.",
   },
   {
-    q: "Are your products EUDR-compliant?",
-    a: "Bamboo is a grass, not a tree, and its cultivation does not require forest clearing. We maintain land-use and supply-chain records to support buyer due diligence under applicable regulations.",
+    q: "How does the EUDR affect your bamboo products?",
+    a: "Bamboo is a grass, not a tree, and its cultivation does not require forest clearing. Under EU Delegated Regulation (EU) 2026/2102, 100% bamboo products are excluded from the EUDR's regulated wood scope, meaning importers do not face timber due-diligence filing obligations on pure bamboo items. Even so, we maintain land-use and supply-chain records to support buyer ESG due diligence.",
   },
 ];
 
@@ -139,14 +139,14 @@ export default function ContactPage() {
             <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
               Get in Touch
             </span>
-            <h1 className="text-5xl md:text-6xl font-bold text-bamboo-900 mb-6 leading-tight">
+            <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-6 leading-tight">
               Let&apos;s Start a
               <br />
               Conversation.
             </h1>
             <p className="text-xl text-bamboo-600 leading-relaxed">
               Whether you are sourcing bamboo at scale, exploring a partnership,
-              or looking to invest — we want to hear from you. We respond to
+              or looking to invest, we'd love to hear from you. We respond to
               every serious enquiry within one business day.
             </p>
           </div>
@@ -187,7 +187,7 @@ export default function ContactPage() {
               <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
                 Send a Message
               </span>
-              <h2 className="text-4xl font-bold text-bamboo-900 mb-5 leading-tight">
+              <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-5 leading-tight">
                 Tell us what you need.
                 <br />
                 <span className="text-bamboo-500">We will take it from there.</span>
@@ -215,7 +215,7 @@ export default function ContactPage() {
                   },
                   {
                     label: "International Buyers",
-                    note: "Export procurement, EUDR-compliant supply chains",
+                    note: "Export procurement, traceable deforestation-free supply chains",
                   },
                   {
                     label: "Investors & Partners",
@@ -355,7 +355,7 @@ export default function ContactPage() {
             <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
               FAQ
             </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900">
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900">
               Common Questions
             </h2>
           </div>

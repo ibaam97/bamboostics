@@ -4,7 +4,7 @@ const members = [
     name: "Dayo Ayodeji",
     role: "Architecture & Business Development",
     discipline: "Architect",
-    bio: "Brings architectural design thinking to product development and leads Bamboostic's commercial strategy — from investor relations and partnership structures to export market positioning. The connective tissue between the farm, the factory, and the customer.",
+    bio: "Brings architectural design thinking to product development and leads Bamboostic's commercial strategy, covering investor relations, partnerships, and export positioning across our farm, factory, and customer operations.",
     avatarBg: "bg-bamboo-200",
     avatarText: "text-bamboo-900",
   },
@@ -13,7 +13,7 @@ const members = [
     name: "Dauda Ladipo",
     role: "Engineering Lead",
     discipline: "Agricultural Engineering",
-    bio: "Oversees the full technical engineering stack — processing machinery, capacity planning, treatment systems, and quality control. His agricultural engineering expertise is what turns 96 hectares of bamboo into precisely specified, commercially graded output.",
+    bio: "Oversees our processing machinery, capacity planning, treatment systems, and quality control. His agricultural engineering expertise is what turns 96 hectares of bamboo into precisely specified, commercially graded output.",
     avatarBg: "bg-earth-200",
     avatarText: "text-earth-900",
   },
@@ -46,7 +46,7 @@ export default function Team() {
           <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
             The Team
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-5">
+          <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-5">
             Built by People Who Know the Ground.
           </h2>
           <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">

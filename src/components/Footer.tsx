@@ -3,10 +3,10 @@ import BrandLogo from "@/components/BrandLogo";
 
 const footerLinks = {
   Products: [
-    { label: "Processing Pipeline", href: "/products#pipeline" },
-    { label: "Raw & Treated Poles", href: "/products" },
-    { label: "Strips & Laminated Boards", href: "/products" },
-    { label: "Finished Goods", href: "/products" },
+    { label: "Processing Pipeline", href: "/about#pipeline" },
+    { label: "Raw & Treated Poles", href: "/catalogue" },
+    { label: "Strips & Laminated Boards", href: "/catalogue" },
+    { label: "Finished Goods", href: "/catalogue" },
   ],
   Company: [
     { label: "About Bamboostic", href: "/about" },
@@ -33,7 +33,7 @@ export default function Footer() {
               <BrandLogo className="w-64 max-w-full p-2" />
             </Link>
             <p className="text-bamboo-300 leading-relaxed max-w-sm mb-5">
-              Nigeria&apos;s vertically integrated bamboo company — from 96 hectares of land
+              Nigeria&apos;s vertically integrated bamboo company, from 96 hectares of farmland
               to processed supply for manufacturers, builders,
               and international buyers worldwide.
             </p>

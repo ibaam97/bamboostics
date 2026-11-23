@@ -67,7 +67,7 @@ export default async function ProductDetailPage({
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-bamboo-500" aria-label="Breadcrumb">
             <Link href="/catalogue" className="hover:text-bamboo-700 transition-colors">
-              Catalogue
+              Products
             </Link>
             <span className="mx-2 text-bamboo-300">/</span>
             <span className="text-bamboo-700">{product.name}</span>
@@ -75,7 +75,18 @@ export default async function ProductDetailPage({
 
           {/* Name + tagline */}
           <header className="mb-8">
-            <h1 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-3 leading-tight">
+            <div className="mb-3">
+              <span
+                className={`inline-block rounded-full px-3.5 py-1 text-xs font-semibold ${
+                  product.status === "available"
+                    ? "bg-bamboo-700 text-white"
+                    : "bg-bamboo-100 text-bamboo-700 border border-bamboo-200"
+                }`}
+              >
+                {product.status === "available" ? "Available to Order" : "Upcoming Release"}
+              </span>
+            </div>
+            <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-3 leading-tight">
               {product.name}
             </h1>
             <p className="text-xl text-bamboo-500 font-medium">{product.tagline}</p>
@@ -181,14 +192,17 @@ export default async function ProductDetailPage({
               Interested in {product.name}?
             </h2>
             <p className="text-bamboo-50 max-w-xl mx-auto mb-8">
-              Made to order in the sizes and finishes you need. Send us your requirements and
-              we&apos;ll prepare a quote.
+              {product.status === "available"
+                ? "Available in standard specifications, with custom sizes and finishes on request. Send us your requirements and we'll prepare a quote."
+                : "This product is currently in our upcoming release pipeline. Register your interest and we'll notify you as soon as it's ready to order."}
             </p>
             <Link
-              href="/contact"
+              href={`/contact?product=${encodeURIComponent(product.name)}`}
               className="inline-flex items-center gap-2 px-8 py-4 bg-white text-bamboo-700 font-semibold rounded-full hover:bg-bamboo-50 transition-colors shadow-lg"
             >
-              Enquire About This Product
+              {product.status === "available"
+                ? "Enquire About This Product"
+                : "Register Interest / Pre-Order Inquiry"}
               <svg
                 className="w-5 h-5"
                 fill="none"

@@ -3,19 +3,19 @@ const signals = [
     stat: "Dec 2026",
     source: "EU Deforestation Regulation",
     headline: "A New Standard for Responsible Sourcing",
-    body: "The EUDR comes into full force in December 2026. Bamboo is a grass, and Bamboostic is building traceability and land-use documentation into its supply chain to support buyer due diligence.",
+    body: "EUDR enforcement begins on 30 December 2026 for large and medium operators (June 2027 for smaller firms). Pure bamboo is a woody grass excluded from the regulation's wood scope, and Bamboostic is building traceability and land-use documentation into its supply chain to support buyer ESG due diligence.",
   },
   {
     stat: "₦6.5T",
-    source: "Nigeria Construction Industry",
+    source: "Nigeria Construction GDP (2024)",
     headline: "A Major Market for Building Materials",
-    body: "Nigeria's construction industry is valued at over ₦6.5 trillion, underpinned by a housing deficit exceeding 20 million units. Demand for locally sourced, durable materials creates opportunities for bamboo in construction and development.",
+    body: "Nigeria's construction sector contributed ~₦6.5 trillion to GDP in 2024 and continues to expand in nominal terms, underpinned by a housing deficit exceeding 20 million units. Demand for locally sourced, durable materials creates opportunities for bamboo in construction and development.",
   },
   {
-    stat: "$122B",
-    source: "Africa Carbon Market — Projected 2033",
-    headline: "Carbon Is Becoming a Revenue Line, Not a Side Note",
-    body: "Africa's voluntary carbon market is projected to grow from $15 billion to $122 billion by 2033. Bamboo regrows from established root systems after harvest; Bamboostic is exploring whether its cultivation operations can qualify for verified credits as a potential supplementary revenue stream.",
+    stat: "$120B+",
+    source: "Africa Carbon Market (2050 Target)",
+    headline: "Carbon Is Becoming a Potential Revenue Line",
+    body: "Under the Africa Carbon Markets Initiative (ACMI), Africa aims to scale voluntary carbon market revenue to $6 billion annually by 2030 and over $120 billion by 2050. Bamboo regrows from established root systems after harvest; Bamboostic is exploring whether its cultivation operations can qualify for verified credits as a potential supplementary revenue stream.",
   },
 ];
 
@@ -28,10 +28,10 @@ export default function Testimonials() {
           <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-5">
             Market Signals
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-5 leading-tight">
-            The thesis is validated.
+          <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-5 leading-tight">
+            The demand is already here.
             <br />
-            <span className="text-bamboo-600">The execution is what remains.</span>
+            <span className="text-bamboo-600">Now we are scaling supply to meet it.</span>
           </h2>
           <p className="text-bamboo-600 leading-relaxed">
             Bamboostic is in its commercial launch phase. Here are the forces

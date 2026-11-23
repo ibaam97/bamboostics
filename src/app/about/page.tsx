@@ -6,8 +6,8 @@ import InvestPartner from "@/components/InvestPartner";
 import BrandLogo from "@/components/BrandLogo";
 
 export const metadata: Metadata = {
-  title: "About — Bamboostic",
-  description: "Bamboostic is the consumer brand of Narbattan Springs Ltd — Nigeria's pioneering bamboo cultivation and processing company, building the future of sustainable materials from Lagos, Abeokuta, Ago-Owu and Ijebu.",
+  title: "About | Bamboostic",
+  description: "Bamboostic is the consumer brand of Narbattan Springs Ltd, a Nigerian bamboo cultivation and processing company operating across Lagos, Abeokuta, Ago-Owu, and Ijebu.",
 };
 
 const timeline = [
@@ -17,7 +17,7 @@ const timeline = [
     description: "Narbattan Springs Ltd begins intensive R&D and cultivation trials, exploring bamboo as a vertically integrated industrial crop with real commercial potential for Nigeria and export markets.",
   },
   {
-    year: "2025 — Q1",
+    year: "2025 (Q1)",
     title: "First Farm Sites Established",
     description: "Bamboo cultivation is established at sites in Abeokuta and Ogun State. Processing trials are underway to confirm commercial-grade output quality.",
   },
@@ -38,19 +38,65 @@ const problems = [
     stat: "10B",
     label: "Net trees lost globally every year",
     description:
-      "15 billion trees are harvested annually worldwide, but only 5 billion are planted. This net loss of 10 billion trees per year makes fast-growing, no-replanting-required bamboo increasingly critical.",
+      "Roughly 15 billion trees are lost globally each year while around 5 billion regrow or are planted. This net loss of ~10 billion trees annually underscores the need for fast-growing, no-replanting-required bamboo.",
   },
   {
-    stat: "6%",
-    label: "Nigeria's remaining forest cover",
+    stat: "<6%",
+    label: "Nigeria's effective natural forest cover",
     description:
-      "Nigeria's forest cover has fallen from 10% of land area in 1996 to just 6% today. Bamboo cultivation directly addresses this deforestation crisis while generating strong commercial returns.",
+      "Nigeria originally gazetted ~10% of its land area as forest reserves, yet effective productive forest cover had already fallen below 6% by the late 1990s, and primary natural forests remain heavily depleted today. Bamboo cultivation offers a renewable alternative without clearing forests.",
   },
   {
     stat: "EUDR",
-    label: "EU Deforestation Regulation — in force",
+    label: "EU Deforestation Regulation (Dec 2026)",
     description:
-      "The EU Deforestation Regulation now restricts timber imports linked to deforestation, creating immediate structural demand for certified deforestation-free alternatives. Bamboo is inherently compliant.",
+      "Taking effect from 30 December 2026 for large and medium operators (and June 2027 for smaller businesses), the EUDR restricts timber linked to deforestation. Pure bamboo is a woody grass excluded from the regulation's wood scope, giving EU buyers a deforestation-free alternative.",
+  },
+];
+
+const audiences = [
+  {
+    title: "Manufacturers & OEMs",
+    description:
+      "Consistent strip and board supply at scale, with spec sheets and certificates of analysis. Source the bamboo feedstock your production line needs.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3 21V9l6 3V9l6 3V5l6 3v13H3Z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M7 16h2m3 0h2m3 0h2M7 21v-3m5 3v-3m5 3v-3M15 5V3m3 3V4" />
+      </svg>
+    ),
+  },
+  {
+    title: "Builders, Developers & Interior Designers",
+    description:
+      "Treated poles, decking, structural panels, and bamboo finishes for residential, commercial, and interior projects.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3 21h18M5 21V8l7-5 7 5v13M5 8h14M8 11v2m4-2v2m4-2v2m-8 2v2m4-2v2m4-2v2" />
+      </svg>
+    ),
+  },
+  {
+    title: "International Buyers",
+    description:
+      "Nigeria-origin bamboo with chain-of-custody traceability, prepared for EU, UK, and US procurement requirements.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3.5 9h17m-17 6h17M12 3a14.5 14.5 0 0 1 0 18m0-18a14.5 14.5 0 0 0 0 18" />
+      </svg>
+    ),
+  },
+  {
+    title: "Retail & Distribution",
+    description:
+      "White-label finished goods, including flooring, panels, and accessories, packed and branded for your market.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="m3 7 9-4 9 4-9 4-9-4Z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3 7v10l9 4 9-4V7M12 11v10m-4-16 9 4" />
+      </svg>
+    ),
   },
 ];
 
@@ -63,7 +109,7 @@ const pillars = [
     ),
     title: "Vertically Integrated",
     description:
-      "From cultivation through treatment, precision processing, and finished products — all under one operation. This integration ensures quality control, full traceability, and maximum value capture at every stage.",
+      "From cultivation through treatment, precision processing, and finished products, everything runs under one operation. This integration ensures quality control, full traceability, and maximum value capture at every stage.",
   },
   {
     icon: (
@@ -97,6 +143,128 @@ const pillars = [
   },
 ];
 
+const stages = [
+  {
+    number: "01",
+    name: "Untreated Bamboo Poles",
+    category: "Raw Output",
+    description:
+      "Freshly harvested culms from our 96 hectares of cultivation land, matured 3–5 years for optimal fibre density. Delivered whole, straight from the grove.",
+    specs: [
+      "Diameters: 80–140 mm",
+      "Lengths: up to 10 m",
+      "Species: Bambusa vulgaris & Dendrocalamus",
+      "Seasonal harvest: April – November",
+    ],
+    uses: "Construction scaffolding · Structural poles · Landscaping & fencing · Nursery stock",
+    gradient: "from-bamboo-50 to-bamboo-100",
+    accent: "text-bamboo-600",
+    border: "border-bamboo-200",
+  },
+  {
+    number: "02",
+    name: "Treated Whole Bamboo",
+    category: "Processed Poles",
+    description:
+      "Culms go through our borate pressure-treatment so they resist borers and mould and hold up outdoors for 20+ years.",
+    specs: [
+      "Borate pressure-treatment",
+      "Moisture content < 12%",
+      "Kiln-dried or air-dried options",
+      "Graded & sorted by diameter class",
+    ],
+    uses: "Structural construction · Fencing & gates · Pergolas & pavilions · B2B export",
+    gradient: "from-bamboo-100 to-bamboo-200",
+    accent: "text-bamboo-700",
+    border: "border-bamboo-200",
+  },
+  {
+    number: "03",
+    name: "Rustic Splits & Slats",
+    category: "Split Processing",
+    description:
+      "Poles quartered and split along the grain into flat, rough-surfaced slats. This is the starting stock for panels and composites, and works well for woven screens and craft supply.",
+    specs: [
+      "Widths: 20–80 mm",
+      "Thicknesses: 5–15 mm",
+      "Natural or carbonised finish",
+      "Bundled in 50 or 100-piece lots",
+    ],
+    uses: "Woven screens · Artisan supply · Furniture frames · Export crating",
+    gradient: "from-bamboo-100 to-sage",
+    accent: "text-bamboo-700",
+    border: "border-bamboo-200",
+  },
+  {
+    number: "04",
+    name: "Precision-Cut Strips",
+    category: "Strip Line",
+    description:
+      "Machine-planed strips cut to tight tolerances on our 16,000 m/day strip line, scaling to 24,000–30,000 m/day by 2027. The primary feedstock for laminated boards and strand-woven products.",
+    specs: [
+      "Width: 20 mm | Thickness: 5 mm (standard)",
+      "Current capacity: ~16,000 m/day",
+      "2027 target: 24,000–30,000 m/day",
+      "Moisture content < 8%",
+    ],
+    uses: "Laminated boards · Strand-woven feedstock · Composite panels · OEM supply",
+    gradient: "from-sage to-bamboo-100",
+    accent: "text-bamboo-600",
+    border: "border-bamboo-200",
+  },
+  {
+    number: "05a",
+    name: "Solid Laminated Boards",
+    category: "Board Products",
+    description:
+      "Strips pressed under high pressure into flat, sturdy boards ready for CNC routing or direct use in cabinetry, flooring, and structural panels.",
+    specs: [
+      "Standard sheets: 2440 × 1220 mm",
+      "Thicknesses: 8–40 mm",
+      "E0 / low-formaldehyde adhesive",
+      "Natural or carbonised finish",
+    ],
+    uses: "Cabinetry · Work surfaces · Structural panels · Furniture manufacturers",
+    gradient: "from-earth-50 to-earth-100",
+    accent: "text-earth-700",
+    border: "border-earth-200",
+  },
+  {
+    number: "05b",
+    name: "Strand-Woven Bamboo",
+    category: "High-Density Product",
+    description:
+      "Strips shredded, resin-impregnated, and compressed at extreme pressure. The result is a dense material with twice the hardness of oak, built for heavy-duty flooring, worktops, and exterior cladding.",
+    specs: [
+      "Janka hardness: 3,200+ lbf",
+      "Density: 1,100–1,250 kg/m³",
+      "Available: planks, blocks, and sheets",
+      "Natural, carbonised & tiger-stripe",
+    ],
+    uses: "Premium flooring · Worktops & countertops · Heavy-traffic commercial surfaces",
+    gradient: "from-earth-100 to-earth-200",
+    accent: "text-earth-700",
+    border: "border-earth-200",
+  },
+  {
+    number: "07",
+    name: "Finished Products",
+    category: "End-Use Goods",
+    description:
+      "Flooring planks, cladding, decking, and panel systems built to standard specifications or custom orders for developers, contractors, and retail buyers.",
+    specs: [
+      "Click-lock flooring planks",
+      "T&G decking profiles",
+      "Custom panel systems",
+      "OEM white-label available",
+    ],
+    uses: "Residential flooring · Commercial fit-out · Façade cladding · Export retail",
+    gradient: "from-bamboo-200 to-bamboo-100",
+    accent: "text-bamboo-800",
+    border: "border-bamboo-300",
+  },
+];
+
 export default function AboutPage() {
   return (
     <>
@@ -108,12 +276,12 @@ export default function AboutPage() {
               About Bamboostic
             </span>
             <BrandLogo className="mb-6 w-56 max-w-full border border-bamboo-100 p-2 sm:w-64" />
-            <h1 className="text-5xl md:text-6xl font-bold text-bamboo-900 mb-6 leading-tight">
+            <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-6 leading-tight">
               Nigeria&apos;s Bamboo Pioneer.{" "}
               <span className="text-bamboo-600">Africa&apos;s Next Export Story.</span>
             </h1>
             <p className="text-xl text-bamboo-600 leading-relaxed">
-              Bamboostic is the consumer brand of Narbattan Springs Ltd — a vertically integrated
+              Bamboostic is the consumer brand of Narbattan Springs Ltd, a vertically integrated
               bamboo cultivation and processing company operating in Lagos, Abeokuta, Ago-Owu and Ijebu, built to
               serve Nigeria&apos;s industrial demand and position Africa in a $79 billion global market.
             </p>
@@ -128,11 +296,11 @@ export default function AboutPage() {
             <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
               The Problem
             </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
               A Timber Challenge and a Local Opportunity.
             </h2>
             <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
-              Multiple converging crises are creating urgent, structural demand for bamboo — and Nigeria
+              Deforestation, rising timber prices, and stricter import rules are driving real demand for bamboo, and Nigeria
               sits at the centre of both the problem and the solution.
             </p>
           </div>
@@ -152,14 +320,46 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Our Story / Timeline */}
+      {/* Who We Serve */}
       <section className="py-24 bg-cream">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
+              Who We Serve
+            </span>
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
+              Built for Builders, Makers &amp; Global Buyers.
+            </h2>
+            <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
+              From raw feedstock for manufacturers to finished architectural goods, every stage of our
+              supply chain serves real commercial demand.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {audiences.map((a) => (
+              <div
+                key={a.title}
+                className="p-6 rounded-2xl bg-white border border-bamboo-100"
+              >
+                <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-bamboo-100 text-bamboo-700 [&>svg]:h-6 [&>svg]:w-6">
+                  {a.icon}
+                </span>
+                <h3 className="text-lg font-bold text-bamboo-900 mb-2">{a.title}</h3>
+                <p className="text-sm text-bamboo-600 leading-relaxed">{a.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Our Story / Timeline */}
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
               Our Journey
             </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900">
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900">
               From Idea to Industry, Since 2022
             </h2>
           </div>
@@ -175,7 +375,7 @@ export default function AboutPage() {
                     index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
                   }`}
                 >
-                  <div className="absolute left-8 md:left-1/2 w-4 h-4 rounded-full bg-bamboo-500 border-4 border-cream -translate-x-1/2 z-10" />
+                  <div className="absolute left-8 md:left-1/2 w-4 h-4 rounded-full bg-bamboo-500 border-4 border-white -translate-x-1/2 z-10" />
                   <div
                     className={`ml-16 md:ml-0 md:w-1/2 ${
                       index % 2 === 0 ? "md:pr-16 md:text-right" : "md:pl-16"
@@ -194,13 +394,13 @@ export default function AboutPage() {
       </section>
 
       {/* What Makes Us Different */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-cream">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
               Our Approach
             </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-bamboo-900 mb-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
               An Integrated Approach
             </h2>
             <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
@@ -212,13 +412,138 @@ export default function AboutPage() {
             {pillars.map((pillar) => (
               <div
                 key={pillar.title}
-                className="p-8 rounded-3xl bg-cream border border-bamboo-100 hover:border-bamboo-200 transition-all duration-300 hover:shadow-lg"
+                className="p-8 rounded-3xl bg-white border border-bamboo-100 hover:border-bamboo-200 transition-all duration-300 hover:shadow-lg"
               >
                 <div className="w-14 h-14 rounded-2xl bg-bamboo-100 text-bamboo-600 flex items-center justify-center mb-6">
                   {pillar.icon}
                 </div>
                 <h3 className="text-xl font-bold text-bamboo-900 mb-3">{pillar.title}</h3>
                 <p className="text-bamboo-600 leading-relaxed">{pillar.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Processing Pipeline */}
+      <section id="pipeline" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="max-w-2xl mb-16">
+            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
+              Processing Pipeline
+            </span>
+            <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-4">
+              Seven Stages. One Source.
+            </h2>
+            <p className="text-lg text-bamboo-600">
+              Our pipeline moves bamboo from raw culm to finished product entirely within
+              Nigeria, keeping supply reliable, maintaining quality, and keeping export
+              value at every step.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            {stages.map((stage, index) => (
+              <div
+                key={stage.number}
+                className={`rounded-3xl border ${stage.border} overflow-hidden`}
+              >
+                <div className={`bg-linear-to-r ${stage.gradient} p-8 md:p-10`}>
+                  <div className="flex flex-col md:flex-row md:items-start gap-6">
+                    <div className="shrink-0 w-20">
+                      <span className="text-5xl font-black text-bamboo-900/10 leading-none block">
+                        {stage.number}
+                      </span>
+                      <span
+                        className={`text-xs font-bold uppercase tracking-widest ${stage.accent} mt-1 block`}
+                      >
+                        {stage.category}
+                      </span>
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold text-bamboo-900 mb-3">
+                        {stage.name}
+                      </h3>
+                      <p className="text-bamboo-700 leading-relaxed mb-6">
+                        {stage.description}
+                      </p>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                          <p className="text-xs font-semibold uppercase tracking-wider text-bamboo-500 mb-2">
+                            Specifications
+                          </p>
+                          <ul className="space-y-1.5">
+                            {stage.specs.map((spec) => (
+                              <li
+                                key={spec}
+                                className="flex items-center gap-2 text-sm text-bamboo-700"
+                              >
+                                <svg
+                                  className="w-4 h-4 text-bamboo-400 shrink-0"
+                                  fill="none"
+                                  viewBox="0 0 24 24"
+                                  stroke="currentColor"
+                                  strokeWidth="2"
+                                >
+                                  <path
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                    d="M5 13l4 4L19 7"
+                                  />
+                                </svg>
+                                {spec}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                        <div>
+                          <p className="text-xs font-semibold uppercase tracking-wider text-bamboo-500 mb-2">
+                            Common Uses
+                          </p>
+                          <p className="text-sm text-bamboo-700 leading-relaxed">
+                            {stage.uses}
+                          </p>
+                          <Link
+                            href="/contact"
+                            className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-bamboo-600 hover:text-bamboo-800 transition-colors"
+                          >
+                            Enquire about this stage
+                            <svg
+                              className="w-4 h-4"
+                              fill="none"
+                              viewBox="0 0 24 24"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                            >
+                              <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                              />
+                            </svg>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                {index < stages.length - 1 && (
+                  <div className="flex justify-center py-3 bg-white/60">
+                    <svg
+                      className="w-5 h-5 text-bamboo-300"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M19 9l-7 7-7-7"
+                      />
+                    </svg>
+                  </div>
+                )}
               </div>
             ))}
           </div>
@@ -238,7 +563,7 @@ export default function AboutPage() {
       <section className="py-24 bg-bamboo-900 text-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">Bamboostic by the Numbers</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-6">Bamboostic by the Numbers</h2>
             <p className="text-xl text-bamboo-300 max-w-2xl mx-auto">
               Real traction. Real assets. Real market.
             </p>
@@ -262,11 +587,11 @@ export default function AboutPage() {
       {/* CTA */}
       <section className="py-24 bg-cream">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-4">
+          <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-4">
             Ready to Partner With Us?
           </h2>
           <p className="text-lg text-bamboo-600 mb-8">
-            Whether you&apos;re a manufacturer, procurement buyer, interior designer, developer, or investor —
+            Whether you&apos;re a manufacturer, procurement buyer, interior designer, developer, or investor,
             we&apos;re open to discussion.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -280,7 +605,7 @@ export default function AboutPage() {
               </svg>
             </Link>
             <Link
-              href="/products"
+              href="/catalogue"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-bamboo-300 text-bamboo-700 font-semibold rounded-full hover:bg-bamboo-50 transition-colors"
             >
               Explore Our Products
@@ -291,4 +616,3 @@ export default function AboutPage() {
     </>
   );
 }
-

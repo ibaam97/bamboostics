@@ -22,14 +22,14 @@ export default function CTA() {
               <span className="inline-block px-4 py-1.5 bg-bamboo-700 text-bamboo-200 rounded-full text-sm font-medium mb-5">
                 Partner With Us
               </span>
-              <h2 className="text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
+              <h2 className="text-2xl md:text-3xl font-bold text-white mb-5 leading-tight">
                 The Bamboo Industry Is Being
                 <br />
                 <span className="text-bamboo-400">Built Right Now.</span>
               </h2>
               <p className="text-lg text-bamboo-300 max-w-2xl mx-auto leading-relaxed">
                 Narbattan Springs Ltd is Nigeria&apos;s first vertically integrated bamboo company.
-                We are early — which means the opportunity to shape the supply chain, secure
+                We are at an early growth stage, so partners still have room to shape the supply chain, secure
                 offtake, or deploy capital is still open.
               </p>
             </div>

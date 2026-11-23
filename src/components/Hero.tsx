@@ -1,9 +1,8 @@
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
+    <section className="relative flex items-center overflow-hidden pt-28 pb-12 md:pt-32 md:pb-14">
       {/* Background pattern */}
       <div className="absolute inset-0 bg-gradient-to-br from-bamboo-50 via-cream to-sage" />
       <div
@@ -13,7 +12,7 @@ export default function Hero() {
         }}
       />
 
-      {/* Animated decorative bamboo stalks — ladder style */}
+      {/* Animated decorative bamboo stalks (ladder style) */}
       <div className="absolute right-0 top-0 bottom-0 w-1/3 opacity-[0.12] hidden lg:block">
         <svg viewBox="0 0 400 900" fill="none" className="h-full w-full" preserveAspectRatio="xMaxYMid slice">
           <defs>
@@ -49,7 +48,7 @@ export default function Hero() {
             `}</style>
           </defs>
 
-          {/* Vertical bamboo stalks — grow down */}
+          {/* Vertical bamboo stalks */}
           <line className="stalk1" x1="100" y1="0" x2="100" y2="900" stroke="#2e6e23" strokeWidth="8" strokeLinecap="round" />
           <line className="stalk2" x1="200" y1="0" x2="200" y2="900" stroke="#2e6e23" strokeWidth="12" strokeLinecap="round" />
           <line className="stalk3" x1="300" y1="0" x2="300" y2="900" stroke="#2e6e23" strokeWidth="6" strokeLinecap="round" />
@@ -73,34 +72,28 @@ export default function Hero() {
         </svg>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-32 pb-20">
-        <div className="max-w-3xl">
-          <BrandLogo className="mb-6 w-56 max-w-full border border-bamboo-100 p-2 sm:w-64" />
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-bamboo-100 text-bamboo-700 text-sm font-medium mb-8">
-            <span className="w-2 h-2 rounded-full bg-bamboo-500 animate-pulse" />
-            Nigeria&apos;s Pioneering Bamboo Company · Lagos · Ijebu, Ogun State
-          </div>
-
-          <h1 className="text-5xl md:text-7xl font-bold text-bamboo-900 leading-[1.1] tracking-tight mb-8">
+      <div className="relative w-full max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="lg:max-w-[66%]">
+          <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 leading-[1.15] tracking-tight mb-5">
             The World Is Running{" "}
-            <span className="relative">
+            <span className="relative inline-block">
               <span className="relative z-10 text-bamboo-600">Out of Timber.</span>
-              <span className="absolute bottom-2 left-0 right-0 h-3 bg-bamboo-200/60 -z-0 rounded" />
+              <span className="absolute bottom-1 left-0 right-0 h-2.5 bg-bamboo-200/60 -z-0 rounded" />
             </span>
             <br />
             We Grow the Alternative.
           </h1>
 
-          <p className="text-xl md:text-2xl text-bamboo-700/80 leading-relaxed mb-12 max-w-2xl">
+          <p className="text-base md:text-lg text-bamboo-700/80 leading-relaxed mb-8 max-w-2xl">
             Bamboostic cultivates and precision-processes bamboo into premium timber alternatives
-            and industrial raw materials — built for Nigeria&apos;s construction boom,
+            and industrial raw materials, built for Nigeria&apos;s construction boom and
             positioned for a <strong className="text-bamboo-700 font-semibold">$79 billion global market</strong>.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
-              href="/products"
-              className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-bamboo-500 rounded-full hover:bg-bamboo-600 transition-all duration-300 shadow-lg shadow-bamboo-500/25 hover:shadow-xl hover:shadow-bamboo-500/30 hover:-translate-y-0.5"
+              href="/catalogue"
+              className="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-white bg-bamboo-500 rounded-full hover:bg-bamboo-600 transition-all duration-300 shadow-lg shadow-bamboo-500/25 hover:shadow-xl hover:shadow-bamboo-500/30 hover:-translate-y-0.5"
             >
               Explore Our Products
               <svg className="ml-2 w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
@@ -109,21 +102,21 @@ export default function Hero() {
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-bamboo-700 bg-white rounded-full hover:bg-bamboo-50 transition-all duration-300 border border-bamboo-200 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-bamboo-700 bg-white rounded-full hover:bg-bamboo-50 transition-all duration-300 border border-bamboo-200 hover:-translate-y-0.5"
             >
               Partner With Us
             </Link>
           </div>
 
           {/* Stats */}
-          <div className="mt-20 grid grid-cols-3 gap-8 max-w-lg">
+          <div className="mt-12 grid grid-cols-3 gap-6 sm:gap-8 max-w-lg">
             {[
               { value: "$79B", label: "Global Bamboo Market" },
               { value: "96 ha", label: "Total Land" },
               { value: "20M+", label: "Nigeria Housing Deficit" },
             ].map((stat) => (
               <div key={stat.label}>
-                <div className="text-3xl md:text-4xl font-bold text-bamboo-600">{stat.value}</div>
+                <div className="text-2xl md:text-3xl font-bold text-bamboo-600">{stat.value}</div>
                 <div className="text-sm text-bamboo-500 mt-1">{stat.label}</div>
               </div>
             ))}

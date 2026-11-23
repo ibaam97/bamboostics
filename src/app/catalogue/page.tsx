@@ -4,9 +4,9 @@ import { getAllProducts } from "@/data/products";
 import { getProductCategory, productCategories } from "@/data/products/categories";
 
 export const metadata: Metadata = {
-  title: "Catalogue | Bamboostic",
+  title: "Products | Bamboostic",
   description:
-    "Browse Bamboostic's finished bamboo and timber products — roll-up blinds, pen holders, lattice fencing and precision-milled strips, all made to order.",
+    "Browse Bamboostic's architectural bamboo goods, homeware, and precision-milled materials. Available in standard specifications, with custom dimensions and finishes on request.",
 };
 
 const products = getAllProducts().map((product) => ({
@@ -17,27 +17,23 @@ const products = getAllProducts().map((product) => ({
 export default function CataloguePage() {
   return (
     <>
-      {/* Hero */}
-      <section className="pt-32 pb-16 bg-linear-to-b from-bamboo-50 to-cream">
+      {/* Compact Header */}
+      <section className="pt-28 pb-8 bg-linear-to-b from-bamboo-50 to-cream">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-6">
-              Catalogue
-            </span>
-            <h1 className="text-5xl md:text-6xl font-bold text-bamboo-900 mb-6 leading-tight">
-              Finished Bamboo, Made to Order.
+          <div className="max-w-2xl">
+            <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-3 leading-tight">
+              Bamboo Products &amp; Materials
             </h1>
-            <p className="text-xl text-bamboo-600 leading-relaxed">
-              Handcrafted, sustainably harvested products — from natural shade and desk
-              organisers to garden screening and precision-milled strips. Every item is
-              built to last and made to your specification.
+            <p className="text-base md:text-lg text-bamboo-600 leading-relaxed">
+              Architectural bamboo goods, homeware, and precision-milled materials, available in
+              standard specifications, with custom dimensions and finishes on request.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Product grid */}
-      <section className="py-20 bg-white">
+      {/* Product grid + Category sidebar */}
+      <section className="pt-8 pb-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <CatalogueProducts
             products={products}

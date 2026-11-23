@@ -22,7 +22,7 @@ const traction = [
     value: "₦600M+",
     label: "Independent Valuation",
     context:
-      "March 2026 third-party valuation of Narbattan Springs Ltd / Bamboostic — pre-commercial launch",
+      "March 2026 third-party valuation of Narbattan Springs Ltd / Bamboostic",
   },
 ];
 
@@ -30,7 +30,7 @@ const market = [
   {
     value: "$79B",
     label: "Global Bamboo Market",
-    context: "2024 market size — projected to reach $100–130B by 2033 at ~6% CAGR",
+    context: "2024 market size, projected to reach $100–130B by 2033 at ~6% CAGR",
   },
   {
     value: "20M+",
@@ -42,7 +42,7 @@ const market = [
     value: "Dec 2026",
     label: "EUDR Enforcement",
     context:
-      "EU Deforestation Regulation fully in force. Bamboo requires no land clearing — inherently compliant from day one",
+      "EU Deforestation Regulation begins 30 Dec 2026 (June 2027 for SMEs). Pure bamboo is excluded from the EUDR wood scope and requires no forest clearing",
   },
 ];
 
@@ -55,7 +55,7 @@ export default function Traction() {
           <span className="inline-block px-4 py-1.5 bg-bamboo-800 text-bamboo-300 rounded-full text-sm font-medium tracking-wide mb-5">
             The Numbers
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
+          <h2 className="text-2xl md:text-3xl font-bold text-white mb-5 leading-tight">
             Real Traction.
             <br />
             <span className="text-bamboo-300">Real Opportunity.</span>
