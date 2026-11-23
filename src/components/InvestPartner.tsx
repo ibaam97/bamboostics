@@ -33,7 +33,7 @@ const models = [
 
 export default function InvestPartner() {
   return (
-    <section className="py-24 bg-cream">
+    <section id="invest" className="py-24 bg-cream">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Dark card wrapper */}
         <div className="bg-bamboo-900 rounded-3xl px-8 py-16 md:px-16">

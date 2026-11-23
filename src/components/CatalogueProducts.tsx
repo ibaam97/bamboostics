@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import AddToEnquiryButton from "@/components/AddToEnquiryButton";
 import {
   PRODUCT_IMAGE_WIDTH,
   PRODUCT_IMAGE_HEIGHT,
@@ -152,53 +153,66 @@ export default function CatalogueProducts({
         </p>
         <div id="catalogue-products" className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
           {visibleProducts.map((product) => (
-            <Link
+            <div
               key={product.slug}
-              href={`/catalogue/${product.slug}`}
               className="group flex flex-col rounded-3xl overflow-hidden bg-cream border border-bamboo-100 hover:border-bamboo-300 transition-all duration-300 hover:shadow-xl hover:shadow-bamboo-100/50 hover:-translate-y-1"
             >
-              <div className="relative aspect-3/2 overflow-hidden">
-                <Image
-                  src={product.image}
-                  alt={product.imageAlt}
-                  width={PRODUCT_IMAGE_WIDTH}
-                  height={PRODUCT_IMAGE_HEIGHT}
-                  loading="lazy"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                  className={`w-full h-full ${product.imageFit === "contain" ? "object-contain bg-bamboo-50" : "object-cover"} group-hover:scale-105 transition-transform duration-500`}
-                />
-                <span
-                  className={`absolute top-3 right-3 rounded-full px-3 py-1 text-xs font-semibold shadow-xs backdrop-blur-xs ${
-                    product.status === "available"
-                      ? "bg-bamboo-700/90 text-white"
-                      : "bg-cream/90 text-bamboo-700 border border-bamboo-200"
-                  }`}
-                >
-                  {product.status === "available" ? "Available" : "Upcoming"}
-                </span>
-              </div>
-              <div className="flex flex-col flex-1 p-5">
-                <h2 className="text-lg font-bold text-bamboo-900 mb-1">{product.name}</h2>
-                <p className="text-sm font-medium text-bamboo-500 mb-2.5">{product.tagline}</p>
-                <p className="text-bamboo-600 text-sm leading-relaxed mb-4 flex-1">
-                  {product.shortDescription}
-                </p>
-                <div className="pt-3.5 border-t border-bamboo-100">
-                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-bamboo-600 group-hover:text-bamboo-800 transition-colors group-hover:gap-2.5">
-                    View details
-                    <svg
-                      className="w-4 h-4"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                    </svg>
+              <Link href={`/catalogue/${product.slug}`} className="flex flex-col flex-1">
+                <div className="relative aspect-3/2 overflow-hidden">
+                  <Image
+                    src={product.image}
+                    alt={product.imageAlt}
+                    width={PRODUCT_IMAGE_WIDTH}
+                    height={PRODUCT_IMAGE_HEIGHT}
+                    loading="lazy"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    className={`w-full h-full ${product.imageFit === "contain" ? "object-contain bg-bamboo-50" : "object-cover"} group-hover:scale-105 transition-transform duration-500`}
+                  />
+                  <span
+                    className={`absolute top-3 right-3 rounded-full px-3 py-1 text-xs font-semibold shadow-xs backdrop-blur-xs ${
+                      product.status === "available"
+                        ? "bg-bamboo-700/90 text-white"
+                        : "bg-cream/90 text-bamboo-700 border border-bamboo-200"
+                    }`}
+                  >
+                    {product.status === "available" ? "Available" : "Upcoming"}
                   </span>
                 </div>
+                <div className="flex flex-col flex-1 p-5 pb-3">
+                  <h2 className="text-lg font-bold text-bamboo-900 mb-1">{product.name}</h2>
+                  <p className="text-sm font-medium text-bamboo-500 mb-2.5">{product.tagline}</p>
+                  <p className="text-bamboo-600 text-sm leading-relaxed flex-1">
+                    {product.shortDescription}
+                  </p>
+                </div>
+              </Link>
+              <div className="px-5 pb-5 pt-3 border-t border-bamboo-100 flex items-center justify-between gap-2">
+                <Link
+                  href={`/catalogue/${product.slug}`}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-bamboo-600 hover:text-bamboo-800 transition-colors"
+                >
+                  View details
+                  <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </Link>
+                <AddToEnquiryButton
+                  item={{
+                    slug: product.slug,
+                    name: product.name,
+                    category: product.category,
+                    status: product.status,
+                    image: product.image,
+                  }}
+                />
               </div>
-            </Link>
+            </div>
           ))}
         </div>
       </div>

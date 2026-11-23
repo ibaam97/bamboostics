@@ -597,7 +597,7 @@ export default function AboutPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-bamboo-500 text-white font-semibold rounded-full hover:bg-bamboo-600 transition-colors shadow-lg shadow-bamboo-500/20"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-bamboo-700 text-white font-semibold rounded-full hover:bg-bamboo-800 transition-colors shadow-lg shadow-bamboo-700/20"
             >
               Get in Touch
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">

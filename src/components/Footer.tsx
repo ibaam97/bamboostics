@@ -1,5 +1,4 @@
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 
 const footerLinks = {
   Products: [
@@ -17,42 +16,50 @@ const footerLinks = {
   "Work With Us": [
     { label: "Supply & Procurement", href: "/contact" },
     { label: "Export & Trade", href: "/contact" },
-    { label: "Invest / Partner", href: "/contact" },
+    { label: "Invest / Partner", href: "/about#invest" },
     { label: "FAQ", href: "/contact#faq" },
   ],
 };
 
 export default function Footer() {
   return (
-    <footer className="bg-bamboo-900 text-bamboo-200">
+    <footer className="bg-bamboo-900 text-bamboo-100">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <Link href="/" aria-label="BambooStic home" className="inline-block mb-6 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bamboo-300">
-              <BrandLogo className="w-64 max-w-full p-2" />
+            <Link
+              href="/"
+              aria-label="BambooStic home"
+              className="inline-block mb-5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bamboo-300"
+            >
+              <span className="block text-2xl font-bold tracking-tight text-white">
+                Bamboo<span className="text-bamboo-300">stic</span>
+              </span>
+              <span className="block text-xs font-medium tracking-wide text-bamboo-200 mt-0.5">
+                Narbattan Springs Ltd
+              </span>
             </Link>
-            <p className="text-bamboo-300 leading-relaxed max-w-sm mb-5">
+            <p className="text-bamboo-100 leading-relaxed max-w-sm mb-5 text-sm">
               Nigeria&apos;s vertically integrated bamboo company, from 96 hectares of farmland
-              to processed supply for manufacturers, builders,
-              and international buyers worldwide.
+              to processed supply for homeowners, builders, manufacturers, and international buyers.
             </p>
-            <address className="not-italic text-sm text-bamboo-500 leading-relaxed mb-8">
+            <address className="not-italic text-sm text-bamboo-200 leading-relaxed mb-8">
               10, Memunat Ayodeji Crescent<br />
               Oregun, Lagos, Nigeria<br />
               <a
                 href="mailto:info@nabattansprings.com"
-                className="hover:text-bamboo-300 transition-colors"
+                className="text-white underline underline-offset-4 decoration-bamboo-400 hover:text-bamboo-200 transition-colors"
               >
                 info@nabattansprings.com
               </a>
             </address>
-            <div className="flex gap-4">
+            <div className="flex gap-3">
               {["Instagram", "Twitter", "LinkedIn"].map((social) => (
                 <a
                   key={social}
                   href="#"
-                  className="w-10 h-10 rounded-full bg-bamboo-800 flex items-center justify-center text-bamboo-400 hover:bg-bamboo-700 hover:text-white transition-colors"
+                  className="w-10 h-10 rounded-full bg-bamboo-800 flex items-center justify-center text-bamboo-100 hover:bg-bamboo-700 hover:text-white transition-colors"
                   aria-label={social}
                 >
                   <span className="text-xs font-bold">{social[0]}</span>
@@ -70,7 +77,7 @@ export default function Footer() {
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="text-bamboo-400 hover:text-white transition-colors text-sm"
+                      className="text-bamboo-100 hover:text-white transition-colors text-sm"
                     >
                       {link.label}
                     </Link>
@@ -82,12 +89,12 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-bamboo-800 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-bamboo-500">
+          <p className="text-sm text-bamboo-200">
             &copy; {new Date().getFullYear()} Narbattan Springs Ltd. Bamboostic&trade; is a registered brand.
           </p>
-          <div className="flex gap-6 text-sm text-bamboo-500">
-            <a href="#" className="hover:text-bamboo-300 transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-bamboo-300 transition-colors">Terms of Service</a>
+          <div className="flex gap-6 text-sm text-bamboo-200">
+            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
           </div>
         </div>
       </div>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ProductGallery from "@/components/ProductGallery";
+import AddToEnquiryButton from "@/components/AddToEnquiryButton";
 import { notFound } from "next/navigation";
 import {
   getAllProducts,
@@ -189,30 +190,40 @@ export default async function ProductDetailPage({
           {/* Call to action */}
           <div className="mt-16 rounded-3xl bg-linear-to-br from-bamboo-500 to-bamboo-700 p-8 md:p-12 text-center">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
-              Interested in {product.name}?
+              {product.status === "available" ? `Order ${product.name}` : `Enquire About ${product.name}`}
             </h2>
             <p className="text-bamboo-50 max-w-xl mx-auto mb-8">
               {product.status === "available"
-                ? "Available in standard specifications, with custom sizes and finishes on request. Send us your requirements and we'll prepare a quote."
-                : "This product is currently in our upcoming release pipeline. Register your interest and we'll notify you as soon as it's ready to order."}
+                ? "In stock in standard sizes, with custom dimensions and finishes available for larger projects. Add it to your enquiry list with no quantity needed."
+                : "Scheduled for an upcoming release. Add it to your enquiry list with no quantity needed and we'll share availability timelines and pricing."}
             </p>
-            <Link
-              href={`/contact?product=${encodeURIComponent(product.name)}`}
-              className="inline-flex items-center gap-2 px-8 py-4 bg-white text-bamboo-700 font-semibold rounded-full hover:bg-bamboo-50 transition-colors shadow-lg"
-            >
-              {product.status === "available"
-                ? "Enquire About This Product"
-                : "Register Interest / Pre-Order Inquiry"}
-              <svg
-                className="w-5 h-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth="2"
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <AddToEnquiryButton
+                variant="full"
+                item={{
+                  slug: product.slug,
+                  name: product.name,
+                  category: product.category,
+                  status: product.status,
+                  image: product.image,
+                }}
+              />
+              <Link
+                href={`/contact?product=${encodeURIComponent(product.name)}&type=order`}
+                className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/60 text-white font-semibold rounded-full hover:bg-white/10 transition-colors"
               >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </Link>
+                Go to Contact Form
+                <svg
+                  className="w-5 h-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </Link>
+            </div>
           </div>
         </div>
       </article>

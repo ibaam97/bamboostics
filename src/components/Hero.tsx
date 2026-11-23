@@ -85,15 +85,15 @@ export default function Hero() {
           </h1>
 
           <p className="text-base md:text-lg text-bamboo-700/80 leading-relaxed mb-8 max-w-2xl">
-            Bamboostic cultivates and precision-processes bamboo into premium timber alternatives
-            and industrial raw materials, built for Nigeria&apos;s construction boom and
-            positioned for a <strong className="text-bamboo-700 font-semibold">$79 billion global market</strong>.
+            Bamboostic grows and crafts durable bamboo doors, furniture, screening, and
+            precision-milled materials in Nigeria, ready in standard sizes or built to your
+            project specs.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
               href="/catalogue"
-              className="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-white bg-bamboo-500 rounded-full hover:bg-bamboo-600 transition-all duration-300 shadow-lg shadow-bamboo-500/25 hover:shadow-xl hover:shadow-bamboo-500/30 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-white bg-bamboo-700 rounded-full hover:bg-bamboo-800 transition-all duration-300 shadow-lg shadow-bamboo-700/20 hover:shadow-xl hover:shadow-bamboo-700/25 hover:-translate-y-0.5"
             >
               Explore Our Products
               <svg className="ml-2 w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
@@ -104,16 +104,16 @@ export default function Hero() {
               href="/contact"
               className="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-bamboo-700 bg-white rounded-full hover:bg-bamboo-50 transition-all duration-300 border border-bamboo-200 hover:-translate-y-0.5"
             >
-              Partner With Us
+              Request a Quote
             </Link>
           </div>
 
           {/* Stats */}
           <div className="mt-12 grid grid-cols-3 gap-6 sm:gap-8 max-w-lg">
             {[
-              { value: "$79B", label: "Global Bamboo Market" },
-              { value: "96 ha", label: "Total Land" },
-              { value: "20M+", label: "Nigeria Housing Deficit" },
+              { value: "96 ha", label: "Managed Groves" },
+              { value: "16,000 m/day", label: "Milling Capacity" },
+              { value: "20+ yrs", label: "Treated Durability" },
             ].map((stat) => (
               <div key={stat.label}>
                 <div className="text-2xl md:text-3xl font-bold text-bamboo-600">{stat.value}</div>

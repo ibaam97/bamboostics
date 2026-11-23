@@ -1,8 +1,8 @@
 import Hero from "@/components/Hero";
 import FeaturedProducts from "@/components/FeaturedProducts";
+import Testimonials from "@/components/Testimonials";
 import Traction from "@/components/Traction";
 import WhyBamboo from "@/components/WhyBamboo";
-import Testimonials from "@/components/Testimonials";
 import CTA from "@/components/CTA";
 
 export default function Home() {
@@ -10,9 +10,9 @@ export default function Home() {
     <>
       <Hero />
       <FeaturedProducts />
+      <Testimonials />
       <Traction />
       <WhyBamboo />
-      <Testimonials />
       <CTA />
     </>
   );
