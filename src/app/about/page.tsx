@@ -3,7 +3,6 @@ import Link from "next/link";
 import Team from "@/components/Team";
 import Sustainability from "@/components/Sustainability";
 import InvestPartner from "@/components/InvestPartner";
-import BrandLogo from "@/components/BrandLogo";
 
 export const metadata: Metadata = {
   title: "About | Bamboostic",
@@ -23,8 +22,8 @@ const timeline = [
   },
   {
     year: "Aug 2025",
-    title: "96 Hectares Secured",
-    description: "Bamboostic secures a total of 96 hectares of land for bamboo cultivation, supporting the development of its integrated growing and processing model.",
+    title: "105 Hectares of Farmland Secured",
+    description: "Bamboostic secures a total of 105 hectares of farmland for bamboo cultivation, supporting the development of its integrated growing and processing model.",
   },
   {
     year: "2026",
@@ -149,11 +148,10 @@ const stages = [
     name: "Untreated Bamboo Poles",
     category: "Raw Output",
     description:
-      "Freshly harvested culms from our 96 hectares of cultivation land, matured 3–5 years for optimal fibre density. Delivered whole, straight from the grove.",
+      "Freshly harvested culms from our 105 hectares of farmland, matured 3–5 years for optimal fibre density. Delivered whole, straight from the grove.",
     specs: [
-      "Diameters: 80–140 mm",
+      "Diameters: up to 90 mm (naturally tapering along the culm)",
       "Lengths: up to 10 m",
-      "Species: Bambusa vulgaris & Dendrocalamus",
       "Seasonal harvest: April – November",
     ],
     uses: "Construction scaffolding · Structural poles · Landscaping & fencing · Nursery stock",
@@ -269,13 +267,9 @@ export default function AboutPage() {
   return (
     <>
       {/* Page Hero */}
-      <section className="pt-32 pb-20 bg-linear-to-b from-sage to-cream">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-6">
-              About Bamboostic
-            </span>
-            <BrandLogo className="mb-6 w-56 max-w-full border border-bamboo-100 p-2 sm:w-64" />
+      <section className="pt-26 pb-10 bg-linear-to-b from-sage to-cream">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="max-w-5xl">
             <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 mb-6 leading-tight">
               Nigeria&apos;s Bamboo Pioneer.{" "}
               <span className="text-bamboo-600">Africa&apos;s Next Export Story.</span>
@@ -290,12 +284,9 @@ export default function AboutPage() {
       </section>
 
       {/* The Problem We Solve */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-              The Problem
-            </span>
+      <section className="py-14 bg-white">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
               A Timber Challenge and a Local Opportunity.
             </h2>
@@ -321,12 +312,9 @@ export default function AboutPage() {
       </section>
 
       {/* Who We Serve */}
-      <section className="py-24 bg-cream">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-              Who We Serve
-            </span>
+      <section className="py-14 bg-cream">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
               Built for Builders, Makers &amp; Global Buyers.
             </h2>
@@ -353,12 +341,9 @@ export default function AboutPage() {
       </section>
 
       {/* Our Story / Timeline */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-              Our Journey
-            </span>
+      <section className="py-14 bg-white">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900">
               From Idea to Industry, Since 2022
             </h2>
@@ -394,12 +379,9 @@ export default function AboutPage() {
       </section>
 
       {/* What Makes Us Different */}
-      <section className="py-24 bg-cream">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-              Our Approach
-            </span>
+      <section className="py-14 bg-cream">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
               An Integrated Approach
             </h2>
@@ -426,12 +408,9 @@ export default function AboutPage() {
       </section>
 
       {/* Processing Pipeline */}
-      <section id="pipeline" className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-2xl mb-16">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-              Processing Pipeline
-            </span>
+      <section id="pipeline" className="py-14 bg-white">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="max-w-2xl mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-4">
               Seven Stages. One Source.
             </h2>
@@ -560,24 +539,24 @@ export default function AboutPage() {
       <InvestPartner />
 
       {/* Traction Numbers */}
-      <section className="py-24 bg-bamboo-900 text-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
+      <section className="py-14 bg-bamboo-900 text-white">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl font-bold mb-6">Bamboostic by the Numbers</h2>
-            <p className="text-xl text-bamboo-300 max-w-2xl mx-auto">
+            <p className="text-xl text-bamboo-100 max-w-2xl mx-auto">
               Real traction. Real assets. Real market.
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { value: "96 ha", label: "Total Land" },
+              { value: "105 ha", label: "Farmland" },
               { value: "35,000+", label: "Culms Ready to Harvest" },
               { value: "~1M m", label: "Bamboo Strip Ready" },
               { value: "₦600M+", label: "Independent Valuation" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <div className="text-4xl md:text-5xl font-bold text-bamboo-300 mb-2">{stat.value}</div>
-                <div className="text-bamboo-400">{stat.label}</div>
+                <div className="text-bamboo-100">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -585,7 +564,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-cream">
+      <section className="py-14 bg-cream">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-4">
             Ready to Partner With Us?

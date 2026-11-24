@@ -25,11 +25,8 @@ export default function Testimonials() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-2xl mb-12">
-          <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-            How Ordering Works
-          </span>
           <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-4 leading-tight">
-            Simple Ordering for Homes, Builders &amp; Bulk Buyers.
+            How Ordering Works
           </h2>
           <p className="text-bamboo-600 leading-relaxed">
             Whether you need a few interior pieces or container-scale bamboo feedstock, getting
@@ -69,7 +66,7 @@ export default function Testimonials() {
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </div>
-          <p className="text-sm text-bamboo-300 leading-relaxed">
+          <p className="text-sm text-bamboo-100 leading-relaxed">
             <span className="text-bamboo-100 font-semibold">Need custom dimensions or bulk pricing?</span>{" "}
             Add the products you are interested in to your enquiry list and our team will reply
             within two business days with availability, pricing, and delivery timelines.

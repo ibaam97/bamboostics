@@ -41,7 +41,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-bamboo-100 leading-relaxed max-w-sm mb-5 text-sm">
-              Nigeria&apos;s vertically integrated bamboo company, from 96 hectares of farmland
+              Nigeria&apos;s vertically integrated bamboo company, from 105 hectares of farmland
               to processed supply for homeowners, builders, manufacturers, and international buyers.
             </p>
             <address className="not-italic text-sm text-bamboo-200 leading-relaxed mb-8">

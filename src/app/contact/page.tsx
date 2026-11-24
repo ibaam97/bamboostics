@@ -152,7 +152,7 @@ export default function ContactPage() {
                     Ijebu, Ogun State
                   </p>
                   <p className="text-xs text-bamboo-500 mt-0.5">
-                    96 hectares of farmland, visits by appointment
+                    105 hectares of farmland, visits by appointment
                   </p>
                 </div>
               </div>
