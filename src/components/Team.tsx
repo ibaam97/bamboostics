@@ -13,7 +13,7 @@ const members = [
     name: "Dauda Ladipo",
     role: "Engineering Lead",
     discipline: "Agricultural Engineering",
-    bio: "Oversees our processing machinery, capacity planning, treatment systems, and quality control. His agricultural engineering expertise is what turns 96 hectares of bamboo into precisely specified, commercially graded output.",
+    bio: "Oversees our processing machinery, capacity planning, treatment systems, and quality control. His agricultural engineering expertise is what turns 105 hectares of bamboo farmland into precisely specified, commercially graded output.",
     avatarBg: "bg-earth-200",
     avatarText: "text-earth-900",
   },
@@ -22,7 +22,7 @@ const members = [
     name: "Laja Adesina",
     role: "Cultivation & R&D",
     discipline: "Agronomy & Animal Science",
-    bio: "Leads bamboo species selection, planting schedules, soil health, and yield optimisation, supporting the development of a consistent long-term bamboo supply.",
+    bio: "Leads cultivation trials, planting schedules, soil health, and yield optimisation, supporting the development of a consistent long-term bamboo supply.",
     avatarBg: "bg-sage",
     avatarText: "text-bamboo-900",
   },
@@ -39,13 +39,10 @@ const members = [
 
 export default function Team() {
   return (
-    <section className="py-24 bg-white">
+    <section className="py-14 bg-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center mb-16">
-          <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-            The Team
-          </span>
+        <div className="text-center mb-10">
           <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-5">
             Built by People Who Know the Ground.
           </h2>

@@ -2,8 +2,8 @@ import Link from "next/link";
 
 const supplyProof = [
   {
-    value: "96 ha",
-    label: "Managed Groves",
+    value: "105 ha",
+    label: "Farmland",
     context: "Cultivated bamboo farmland in Ogun State supplying raw poles and milled feedstock directly",
   },
   {

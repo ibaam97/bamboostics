@@ -50,9 +50,6 @@ export default function WhyBamboo() {
     <section className="py-24 bg-cream">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-            The Case for Bamboo
-          </span>
           <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-6">
             Four Reasons the Market is Moving
           </h2>

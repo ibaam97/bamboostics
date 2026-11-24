@@ -33,22 +33,19 @@ const models = [
 
 export default function InvestPartner() {
   return (
-    <section id="invest" className="py-24 bg-cream">
+    <section id="invest" className="py-14 bg-cream">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Dark card wrapper */}
         <div className="bg-bamboo-900 rounded-3xl px-8 py-16 md:px-16">
           {/* Header */}
           <div className="text-center mb-14">
-            <span className="inline-block px-4 py-1.5 bg-bamboo-800 text-bamboo-300 rounded-full text-sm font-medium mb-5">
-              Invest &amp; Partner
-            </span>
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-5">
               Four Ways to Be Part of{" "}
-              <span className="text-bamboo-400">
+              <span className="text-bamboo-300">
                 Nigeria&apos;s Bamboo Story.
               </span>
             </h2>
-            <p className="text-lg text-bamboo-300 max-w-2xl mx-auto">
+            <p className="text-lg text-bamboo-100 max-w-2xl mx-auto">
               Narbattan Springs Ltd is building the first vertically integrated
               bamboo operation in Nigeria. The window to structure involvement
               on good terms is open now, before full commercial scale is
@@ -64,19 +61,19 @@ export default function InvestPartner() {
                 className="bg-bamboo-800 rounded-2xl p-8 flex flex-col gap-5"
               >
                 <div className="flex items-start justify-between">
-                  <span className="text-bamboo-500 text-sm font-bold uppercase tracking-widest">
+                  <span className="text-bamboo-200 text-sm font-bold uppercase tracking-widest">
                     {model.number}
                   </span>
                 </div>
                 <h3 className="text-xl font-bold text-white">{model.title}</h3>
-                <p className="text-bamboo-300 leading-relaxed text-sm flex-1">
+                <p className="text-bamboo-100 leading-relaxed text-sm flex-1">
                   {model.description}
                 </p>
                 <div className="flex flex-wrap gap-2 pt-2 border-t border-bamboo-700">
                   {model.suitedFor.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 bg-bamboo-900 text-bamboo-400 text-xs font-medium rounded-full"
+                      className="px-3 py-1 bg-bamboo-900 text-bamboo-200 text-xs font-medium rounded-full"
                     >
                       {tag}
                     </span>
@@ -88,7 +85,7 @@ export default function InvestPartner() {
 
           {/* How it starts */}
           <div className="bg-bamboo-800 rounded-2xl p-8 mb-12">
-            <h3 className="text-base font-bold text-bamboo-300 uppercase tracking-widest mb-5">
+            <h3 className="text-base font-bold text-bamboo-200 uppercase tracking-widest mb-5">
               How conversations typically begin
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -115,7 +112,7 @@ export default function InvestPartner() {
                   </div>
                   <div>
                     <p className="font-semibold text-white text-sm">{s.label}</p>
-                    <p className="text-bamboo-400 text-xs leading-relaxed mt-1">{s.note}</p>
+                    <p className="text-bamboo-100 text-xs leading-relaxed mt-1">{s.note}</p>
                   </div>
                 </div>
               ))}
@@ -135,7 +132,7 @@ export default function InvestPartner() {
             </Link>
             <Link
               href="/about#sustainability"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-bamboo-600 text-bamboo-300 font-semibold rounded-full hover:border-bamboo-400 hover:text-bamboo-200 transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-bamboo-400 text-white font-semibold rounded-full hover:bg-bamboo-800 transition-colors"
             >
               Our ESG Credentials
             </Link>

@@ -36,13 +36,10 @@ const pillars = [
 
 export default function Sustainability() {
   return (
-    <section id="sustainability" className="py-24 bg-cream">
+    <section id="sustainability" className="py-14 bg-cream">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center mb-16">
-          <span className="inline-block px-4 py-1.5 bg-bamboo-100 text-bamboo-700 rounded-full text-sm font-medium mb-4">
-            Sustainability & ESG
-          </span>
+        <div className="text-center mb-10">
           <h2 className="text-2xl md:text-3xl font-bold text-bamboo-900 mb-5">
             Clean Supply. Carbon Returns.{" "}
             <span className="text-bamboo-600">Compliance Built In.</span>
@@ -86,7 +83,7 @@ export default function Sustainability() {
 
         {/* Bottom note */}
         <div className="mt-12 p-6 rounded-2xl bg-bamboo-900 text-center">
-          <p className="text-bamboo-300 text-sm leading-relaxed max-w-2xl mx-auto">
+          <p className="text-bamboo-100 text-sm leading-relaxed max-w-2xl mx-auto">
             Narbattan Springs Ltd is pursuing gasification infrastructure as a
             downstream extension, turning bamboo offcuts and waste into clean energy as
             part of a zero-waste processing model.
