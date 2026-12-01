@@ -48,10 +48,10 @@ export default function Footer() {
               10, Memunat Ayodeji Crescent<br />
               Oregun, Lagos, Nigeria<br />
               <a
-                href="mailto:info@nabattansprings.com"
+                href="mailto:info@bamboostic.com"
                 className="text-white underline underline-offset-4 decoration-bamboo-400 hover:text-bamboo-200 transition-colors"
               >
-                info@nabattansprings.com
+                info@bamboostic.com
               </a>
             </address>
             <div className="flex gap-3">

@@ -108,7 +108,7 @@ export default function ContactForm() {
       .filter((line): line is string => line !== null)
       .join("\n");
 
-    const mailtoUrl = `mailto:info@nabattansprings.com?subject=${subject}&body=${encodeURIComponent(bodyLines)}`;
+    const mailtoUrl = `mailto:info@bamboostic.com?subject=${subject}&body=${encodeURIComponent(bodyLines)}`;
     window.location.href = mailtoUrl;
     setSubmitted(true);
   };
@@ -269,7 +269,7 @@ export default function ContactForm() {
             className="rounded-xl border border-bamboo-200 bg-bamboo-50 p-4 text-xs text-bamboo-800 leading-relaxed"
           >
             Your enquiry has been prepared in your email app addressed to{" "}
-            <span className="font-semibold">info@nabattansprings.com</span>. Hit send there to
+            <span className="font-semibold">info@bamboostic.com</span>. Hit send there to
             deliver it, and our team will reply within two business days.
           </div>
         )}

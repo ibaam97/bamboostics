@@ -159,7 +159,7 @@ export default function ContactPage() {
 
               {/* Wide Email Card */}
               <a
-                href="mailto:info@nabattansprings.com"
+                href="mailto:info@bamboostic.com"
                 className="flex items-center gap-4 p-5 rounded-2xl bg-white border border-bamboo-100 hover:border-bamboo-300 hover:shadow-md transition-all"
               >
                 <div className="w-10 h-10 rounded-xl bg-bamboo-100 text-bamboo-600 flex items-center justify-center shrink-0">
@@ -172,7 +172,7 @@ export default function ContactPage() {
                     Email
                   </p>
                   <p className="text-sm font-semibold text-bamboo-900 truncate">
-                    info@nabattansprings.com
+                    info@bamboostic.com
                   </p>
                   <p className="text-xs text-bamboo-500 mt-0.5">
                     For product orders, supply, export, investment, and general enquiries
