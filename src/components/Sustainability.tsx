@@ -14,7 +14,7 @@ const pillars = [
     stat: "EUDR",
     statLabel: "100% bamboo out of wood scope",
     title: "Bamboo Is a Grass, Not a Tree",
-    body: "The EU Deforestation Regulation restricts forest-risk timber imports from 30 December 2026 (June 2027 for smaller firms). Because bamboo is classified as a woody grass, 100% bamboo products fall outside the EUDR's regulated wood scope, though Bamboostic still keeps land-use and supply-chain records to support buyer due diligence.",
+    body: "The EU Deforestation Regulation restricts forest-risk timber imports from 30 December 2026 (June 2027 for smaller firms). Because bamboo is classified as a woody grass, 100% bamboo products fall outside the EUDR's regulated wood scope, though BambooStic still keeps land-use and supply-chain records to support buyer due diligence.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
@@ -25,7 +25,7 @@ const pillars = [
     stat: "$120B+",
     statLabel: "ACMI 2050 Africa target",
     title: "Carbon Credits as a Revenue Stream",
-    body: "The Africa Carbon Markets Initiative (ACMI) targets $6 billion in annual carbon-market revenue for Africa by 2030 and over $120 billion by 2050 (alongside $22 billion in global carbon-project and offtake capital commitments recorded in 2025). Bamboostic is exploring whether its cultivation operations can qualify for verified carbon credits as a potential supplementary revenue stream alongside product sales.",
+    body: "The Africa Carbon Markets Initiative (ACMI) targets $6 billion in annual carbon-market revenue for Africa by 2030 and over $120 billion by 2050 (alongside $22 billion in global carbon-project and offtake capital commitments recorded in 2025). BambooStic is exploring whether its cultivation operations can qualify for verified carbon credits as a potential supplementary revenue stream alongside product sales.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
@@ -45,7 +45,7 @@ export default function Sustainability() {
             <span className="text-bamboo-600">Compliance Built In.</span>
           </h2>
           <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
-            Bamboostic&apos;s ESG credentials are not retrofitted onto a legacy
+            BambooStic&apos;s ESG credentials are not retrofitted onto a legacy
             operation. They come directly from how bamboo grows and how we run
             way we farm it.
           </p>

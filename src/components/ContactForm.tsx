@@ -42,10 +42,10 @@ function buildDraftFromItems(items: EnquiryItem[], fallbackProduct: string | nul
         ? `- ${item.name} (Upcoming release)`
         : `- ${item.name}`
     );
-    return `Hi Bamboostic team,\n\nI am interested in the following products:\n${lines.join("\n")}\n\nPlease share availability, pricing, and delivery details.`;
+    return `Hi BambooStic team,\n\nI am interested in the following products:\n${lines.join("\n")}\n\nPlease share availability, pricing, and delivery details.`;
   }
   if (fallbackProduct) {
-    return `Hi Bamboostic team,\n\nI am interested in:\n- ${fallbackProduct}\n\nPlease share availability, pricing, and delivery details.`;
+    return `Hi BambooStic team,\n\nI am interested in:\n- ${fallbackProduct}\n\nPlease share availability, pricing, and delivery details.`;
   }
   return "";
 }
@@ -93,7 +93,7 @@ export default function ContactForm() {
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     const subject = encodeURIComponent(
-      `Bamboostic Enquiry${name ? ` from ${name}` : ""}`
+      `BambooStic Enquiry${name ? ` from ${name}` : ""}`
     );
     const bodyLines = [
       `Name: ${name}`,
@@ -275,7 +275,7 @@ export default function ContactForm() {
         )}
 
         <p className="text-xs text-bamboo-400 text-center">
-          Narbattan Springs Ltd · Bamboostic · Lagos, Nigeria
+          Narbattan Springs Ltd · BambooStic · Lagos, Nigeria
         </p>
       </form>
     </div>

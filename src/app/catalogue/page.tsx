@@ -4,9 +4,9 @@ import { getAllProducts } from "@/data/products";
 import { getProductCategory, productCategories } from "@/data/products/categories";
 
 export const metadata: Metadata = {
-  title: "Products | Bamboostic",
+  title: "Products | BambooStic",
   description:
-    "Browse Bamboostic's architectural bamboo goods, homeware, and precision-milled materials. Available in standard specifications, with custom dimensions and finishes on request.",
+    "Browse BambooStic's architectural bamboo goods, homeware, and precision-milled materials. Available in standard specifications, with custom dimensions and finishes on request.",
 };
 
 const products = getAllProducts().map((product) => ({

@@ -29,7 +29,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 group">
             <BrandLogo className="w-28 border border-bamboo-200 p-1" priority />
             <span className="hidden sm:block text-2xl font-bold text-bamboo-800 tracking-tight">
-              Bamboo<span className="text-bamboo-500">stic</span>
+              Bamboo<span className="text-bamboo-500">Stic</span>
             </span>
           </Link>
 

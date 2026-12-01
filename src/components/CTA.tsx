@@ -21,7 +21,7 @@ export default function CTA() {
             <div className="text-center mb-12">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 leading-tight">
                 Ready to Order or Specify{" "}
-                <span className="text-bamboo-300">Bamboostic?</span>
+                <span className="text-bamboo-300">BambooStic?</span>
               </h2>
               <p className="text-base md:text-lg text-bamboo-100 max-w-2xl mx-auto leading-relaxed">
                 Browse our available products and raw materials, or send us your project

@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bamboostic | Sustainable Bamboo Products & Materials",
+  title: "BambooStic | Sustainable Bamboo Products & Materials",
   description:
-    "From thriving bamboo groves to premium raw materials and beautifully finished products. We grow, harvest, and craft bamboo with respect for the earth.",
+    "From thriving bamboo groves to premium raw materials and beautifully finished products. We grow and craft bamboo with respect for the earth.",
 };
 
 export default function RootLayout({

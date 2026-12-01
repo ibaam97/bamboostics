@@ -19,7 +19,7 @@ const models = [
     number: "03",
     title: "Join the Supply Network",
     description:
-      "Set up your own bamboo cultivation or processing operation within the Bamboostic supply network. We provide the technical blueprint, market access, and procurement aggregation. You remain independently owned and operated, with Bamboostic as your market channel.",
+      "Set up your own bamboo cultivation or processing operation within the BambooStic supply network. We provide the technical blueprint, market access, and procurement aggregation. You remain independently owned and operated, with BambooStic as your market channel.",
     suitedFor: ["Agribusiness operators", "Cooperatives", "Entrepreneurs"],
   },
   {

@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact | Bamboostic",
+  title: "Contact | BambooStic",
   description:
-    "Get in touch with Bamboostic (Narbattan Springs Ltd) for product orders, supply enquiries, export partnerships, investment discussions, and farm visits.",
+    "Get in touch with BambooStic (Narbattan Springs Ltd) for product orders, supply enquiries, export partnerships, investment discussions, and farm visits.",
 };
 
 const faqs = [
@@ -19,11 +19,11 @@ const faqs = [
   },
   {
     q: "Do you export internationally?",
-    a: "Yes. Bamboostic is actively serving export enquiries across Europe, the Middle East, and North America. Pure bamboo is botanically a woody grass excluded from the EU Deforestation Regulation (EUDR) wood scope (taking effect 30 December 2026 for large and medium operators), and we maintain land-use traceability, export documentation, and phytosanitary certification.",
+    a: "Yes. BambooStic is actively serving export enquiries across Europe, the Middle East, and North America. Pure bamboo is botanically a woody grass excluded from the EU Deforestation Regulation (EUDR) wood scope (taking effect 30 December 2026 for large and medium operators), and we maintain land-use traceability, export documentation, and phytosanitary certification.",
   },
   {
-    q: "How can I invest in or partner with Bamboostic?",
-    a: "We offer several partnership structures: financing a specific operation, setting up your own farm managed by Narbattan with an offtake agreement, establishing a standalone operation within the Bamboostic supply network, or proposing your own structure. Reach out via the form above and we will arrange a conversation.",
+    q: "How can I invest in or partner with BambooStic?",
+    a: "We offer several partnership structures: financing a specific operation, setting up your own farm managed by Narbattan with an offtake agreement, establishing a standalone operation within the BambooStic supply network, or proposing your own structure. Reach out via the form above and we will arrange a conversation.",
   },
   {
     q: "How does the EUDR affect your bamboo products?",
