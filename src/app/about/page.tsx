@@ -5,8 +5,8 @@ import Sustainability from "@/components/Sustainability";
 import InvestPartner from "@/components/InvestPartner";
 
 export const metadata: Metadata = {
-  title: "About | Bamboostic",
-  description: "Bamboostic is the consumer brand of Narbattan Springs Ltd, a Nigerian bamboo cultivation and processing company operating across Lagos, Abeokuta, Ago-Owu, and Ijebu.",
+  title: "About | BambooStic",
+  description: "BambooStic is the consumer brand of Narbattan Springs Ltd, a Nigerian bamboo cultivation and processing company operating across Lagos, Abeokuta, Ago-Owu, and Ijebu.",
 };
 
 const timeline = [
@@ -23,12 +23,12 @@ const timeline = [
   {
     year: "Aug 2025",
     title: "105 Hectares of Farmland Secured",
-    description: "Bamboostic secures a total of 105 hectares of farmland for bamboo cultivation, supporting the development of its integrated growing and processing model.",
+    description: "BambooStic secures a total of 105 hectares of farmland for bamboo cultivation, supporting the development of its integrated growing and processing model.",
   },
   {
     year: "2026",
     title: "Full Commercial Operations Launch",
-    description: "With approximately one million metres of bamboo strip ready for processing and strip capacity of 16,000m per day, Bamboostic enters full commercial operation. Independently valued at ₦600–650 million.",
+    description: "With approximately one million metres of bamboo strip ready for processing and strip capacity of 10,000m per day, BambooStic enters full commercial operation. Independently valued at ₦600–650 million.",
   },
 ];
 
@@ -118,7 +118,7 @@ const pillars = [
     ),
     title: "Local Materials Production",
     description:
-      "Bamboostic cultivates and processes bamboo in Nigeria, building domestic production capability from raw material through finished goods.",
+      "BambooStic cultivates and processes bamboo in Nigeria, building domestic production capability from raw material through finished goods.",
   },
   {
     icon: (
@@ -164,7 +164,7 @@ const stages = [
     name: "Treated Whole Bamboo",
     category: "Processed Poles",
     description:
-      "Culms go through our borate pressure-treatment so they resist borers and mould and hold up outdoors for 20+ years.",
+      "Culms go through our borate pressure-treatment so they resist borers and mould and hold up outdoors for 5+ years.",
     specs: [
       "Borate pressure-treatment",
       "Moisture content < 12%",
@@ -198,10 +198,10 @@ const stages = [
     name: "Precision-Cut Strips",
     category: "Strip Line",
     description:
-      "Machine-planed strips cut to tight tolerances on our 16,000 m/day strip line, scaling to 24,000–30,000 m/day by 2027. The primary feedstock for laminated boards and strand-woven products.",
+      "Machine-planed strips cut to tight tolerances on our 10,000 m/day strip line, scaling to 24,000–30,000 m/day by 2027. The primary feedstock for laminated boards and strand-woven products.",
     specs: [
       "Width: 20 mm | Thickness: 5 mm (standard)",
-      "Current capacity: ~16,000 m/day",
+      "Current capacity: ~10,000 m/day",
       "2027 target: 24,000–30,000 m/day",
       "Moisture content < 8%",
     ],
@@ -275,7 +275,7 @@ export default function AboutPage() {
               <span className="text-bamboo-600">Africa&apos;s Next Export Story.</span>
             </h1>
             <p className="text-xl text-bamboo-600 leading-relaxed">
-              Bamboostic is the consumer brand of Narbattan Springs Ltd, a vertically integrated
+              BambooStic is the consumer brand of Narbattan Springs Ltd, a vertically integrated
               bamboo cultivation and processing company operating in Lagos, Abeokuta, Ago-Owu and Ijebu, built to
               serve Nigeria&apos;s industrial demand and position Africa in a $79 billion global market.
             </p>
@@ -542,7 +542,7 @@ export default function AboutPage() {
       <section className="py-14 bg-bamboo-900 text-white">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h2 className="text-2xl md:text-3xl font-bold mb-6">Bamboostic by the Numbers</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-6">BambooStic by the Numbers</h2>
             <p className="text-xl text-bamboo-100 max-w-2xl mx-auto">
               Real traction. Real assets. Real market.
             </p>
@@ -550,7 +550,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
               { value: "105 ha", label: "Farmland" },
-              { value: "35,000+", label: "Culms Ready to Harvest" },
+              { value: "25,000+", label: "Culms Ready to Harvest" },
               { value: "~1M m", label: "Bamboo Strip Ready" },
               { value: "₦600M+", label: "Independent Valuation" },
             ].map((stat) => (

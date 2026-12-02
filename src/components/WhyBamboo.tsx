@@ -19,7 +19,7 @@ const reasons = [
     stat: "Dec 2026",
     title: "EUDR Changes the Rules",
     description:
-      "The EU Deforestation Regulation begins enforcement on 30 December 2026 (June 2027 for micro and small enterprises), requiring due diligence for regulated timber. Bamboo is a woody grass excluded from the EUDR wood scope, and Bamboostic is building traceability and land-use documentation into its supply chain.",
+      "The EU Deforestation Regulation begins enforcement on 30 December 2026 (June 2027 for micro and small enterprises), requiring due diligence for regulated timber. Bamboo is a woody grass excluded from the EUDR wood scope, and BambooStic is building traceability and land-use documentation into its supply chain.",
   },
   {
     icon: (

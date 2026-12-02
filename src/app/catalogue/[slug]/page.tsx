@@ -22,10 +22,10 @@ export async function generateMetadata({
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) {
-    return { title: "Product Not Found | Bamboostic" };
+    return { title: "Product Not Found | BambooStic" };
   }
   return {
-    title: `${product.name} | Bamboostic`,
+    title: `${product.name} | BambooStic`,
     description: product.metaDescription,
   };
 }
@@ -52,7 +52,7 @@ export default async function ProductDetailPage({
     category: "Bamboo & timber products",
     brand: {
       "@type": "Brand",
-      name: "Bamboostic",
+      name: "BambooStic",
     },
   };
 

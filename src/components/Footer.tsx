@@ -8,7 +8,7 @@ const footerLinks = {
     { label: "Finished Goods", href: "/catalogue" },
   ],
   Company: [
-    { label: "About Bamboostic", href: "/about" },
+    { label: "About BambooStic", href: "/about" },
     { label: "Land & Cultivation", href: "/about" },
     { label: "Our Story", href: "/about" },
     { label: "Contact", href: "/contact" },
@@ -34,7 +34,7 @@ export default function Footer() {
               className="inline-block mb-5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bamboo-300"
             >
               <span className="block text-2xl font-bold tracking-tight text-white">
-                Bamboo<span className="text-bamboo-300">stic</span>
+                Bamboo<span className="text-bamboo-300">Stic</span>
               </span>
               <span className="block text-xs font-medium tracking-wide text-bamboo-200 mt-0.5">
                 Narbattan Springs Ltd
@@ -90,7 +90,7 @@ export default function Footer() {
 
         <div className="mt-16 pt-8 border-t border-bamboo-800 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-bamboo-200">
-            &copy; {new Date().getFullYear()} Narbattan Springs Ltd. Bamboostic&trade; is a registered brand.
+            &copy; {new Date().getFullYear()} Narbattan Springs Ltd. BambooStic&trade; is a registered brand.
           </p>
           <div className="flex gap-6 text-sm text-bamboo-200">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

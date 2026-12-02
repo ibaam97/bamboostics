@@ -7,17 +7,17 @@ const supplyProof = [
     context: "Cultivated bamboo farmland in Ogun State supplying raw poles and milled feedstock directly",
   },
   {
-    value: "35,000+",
+    value: "25,000+",
     label: "Mature Culms",
     context: "Actively harvested and seasoned for structural poles, joinery, and finished goods",
   },
   {
-    value: "16,000 m/day",
+    value: "10,000 m/day",
     label: "Strip Milling Line",
     context: "Consistent precision-cut strips for cabinetry, paneling, and custom fabrication",
   },
   {
-    value: "20+ yrs",
+    value: "5+ yrs",
     label: "Treated Service Life",
     context: "Borate pressure-treated bamboo built to resist borers, mould, and outdoor weather",
   },
@@ -85,10 +85,10 @@ export default function Traction() {
         {/* Divider */}
         <div className="border-t border-bamboo-700 mb-10" />
 
-        {/* Why Buyers Choose Bamboostic */}
+        {/* Why Buyers Choose BambooStic */}
         <div className="mb-12">
           <p className="text-xs font-bold uppercase tracking-widest text-earth-300 mb-5">
-            Why Buyers Choose Bamboostic
+            Why Buyers Choose BambooStic
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {buyerAdvantages.map((item) => (

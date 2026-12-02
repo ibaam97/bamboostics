@@ -4,7 +4,7 @@ const members = [
     name: "Dayo Ayodeji",
     role: "Architecture & Business Development",
     discipline: "Architect",
-    bio: "Brings architectural design thinking to product development and leads Bamboostic's commercial strategy, covering investor relations, partnerships, and export positioning across our farm, factory, and customer operations.",
+    bio: "Brings architectural design thinking to product development and leads BambooStic's commercial strategy, covering investor relations, partnerships, and export positioning across our farm, factory, and customer operations.",
     avatarBg: "bg-bamboo-200",
     avatarText: "text-bamboo-900",
   },
@@ -31,7 +31,7 @@ const members = [
     name: "Ayobami Ayodeji",
     role: "International Liaisons",
     discipline: "Industrial Engineering & AI",
-    bio: "Drives international trade relationships and market development across Europe, the Middle East, and North America. Industrial engineering discipline applied to process optimisation; AI and data systems lens informing Bamboostic's operations and market intelligence strategy.",
+    bio: "Drives international trade relationships and market development across Europe, the Middle East, and North America. Industrial engineering discipline applied to process optimisation; AI and data systems lens informing BambooStic's operations and market intelligence strategy.",
     avatarBg: "bg-bamboo-100",
     avatarText: "text-bamboo-800",
   },
@@ -47,7 +47,7 @@ export default function Team() {
             Built by People Who Know the Ground.
           </h2>
           <p className="text-lg text-bamboo-600 max-w-2xl mx-auto">
-            Bamboostic is a working operation built by specialists in
+            BambooStic is a working operation built by specialists in
             architecture, engineering, agronomy, and trade, bringing complementary
             expertise across the business.
           </p>

@@ -19,7 +19,7 @@ export default function Hero() {
             <h1 className="text-3xl md:text-4xl font-bold text-bamboo-900 leading-[1.15] tracking-tight mb-5">
               Timber Is{" "}
               <span className="relative inline-block">
-                <span className="relative z-10 text-bamboo-600">Getting Scarcer.</span>
+                <span className="relative z-10 text-bamboo-600">Scarce.</span>
                 <span className="absolute bottom-1 left-0 right-0 h-2.5 bg-bamboo-200/60 -z-0 rounded" />
               </span>
               <br />
@@ -27,7 +27,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-base md:text-lg text-bamboo-800 leading-relaxed mb-8 max-w-2xl">
-              Bamboostic grows and crafts durable bamboo doors, furniture, screening, and
+              BambooStic grows and crafts durable bamboo doors, furniture, screening, and
               precision-milled materials in Nigeria, ready in standard sizes or built to your
               project specs.
             </p>
@@ -54,8 +54,8 @@ export default function Hero() {
             <div className="mt-10 grid grid-cols-3 gap-3 sm:gap-10 max-w-2xl">
               {[
                 { value: "105 ha", label: "Farmland" },
-                { value: "16,000 m/day", label: "Milling Capacity" },
-                { value: "20+ yrs", label: "Treated Durability" },
+                { value: "10,000 m/day", label: "Milling Capacity" },
+                { value: "5+ yrs", label: "Treated Durability" },
               ].map((stat) => (
                 <div key={stat.label}>
                   <div className="text-lg sm:text-2xl md:text-3xl font-bold text-bamboo-700 whitespace-nowrap">{stat.value}</div>
